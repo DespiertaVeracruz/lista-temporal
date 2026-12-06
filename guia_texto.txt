@@ -28,51 +28,15 @@ en vivo
 
 AHORA
 
-12:00
+17:30
 
-12:30
+18:00
 
-13:00
+18:30
 
-13:30
+19:00
 
 EN VIVO
-12:00 - 13:00 (1H)
-
-adn Noticias con Max Espejel
-
-adn Noticias con Max Espejel
-
-13:00 - 14:00 (1H)
-
-Domingo adn con Tania Gómez
-
-Domingo adn con Tania Gómez
-
-14:00 - 15:00 (1H)
-
-Es Tendencia con Max Espejel
-
-Es Tendencia con Max Espejel
-
-15:00 - 16:00 (1H)
-
-El Foco
-
-El Foco
-
-16:00 - 16:30 (30 MINS)
-
-adn de la Historia
-
-adn de la Historia
-
-16:30 - 17:00 (30 MINS)
-
-La Otra Aventura
-
-La Otra Aventura
-
 17:00 - 18:00 (1H)
 
 adn Noticias con Tania Gómez
@@ -175,15 +139,45 @@ Tu Mañana con Ellas con Mara Durón, Vaitiare Mateos y Valentina Rodríguez
 
 Tu Mañana con Ellas con Mara Durón, Vaitiare Mateos y Valentina Rodríguez
 
+12:00 - 12:30 (30 MINS)
+
+A Quien Corresponda
+
+A Quien Corresponda
+
+12:30 - 13:00 (30 MINS)
+
+Es Negocio con Carlos Mota
+
+Es Negocio con Carlos Mota
+
+13:00 - 14:00 (1H)
+
+Noticias en Tiempo Real con Uriel Estrada y Romina Ramos
+
+Noticias en Tiempo Real con Uriel Estrada y Romina Ramos
+
+14:00 - 15:00 (1H)
+
+Tren del Meme con Valentina Rodríguez y Hernán Hochtrasser
+
+Tren del Meme con Valentina Rodríguez y Hernán Hochtrasser
+
+15:00 - 16:00 (1H)
+
+Es Tendencia Con José Luis Mora
+
+Es Tendencia Con José Luis Mora
+
+16:00 - 17:00 (1H)
+
+adn Noticias con Alejandro Brofft y Claudia Echeverry
+
+adn Noticias con Alejandro Brofft y Claudia Echeverry
+
 Sin transmisión disponible
 
 EN VIVO
-09:00 - 15:00 (6H)
-
-Hechos en vivo
-
-Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
-
 15:00 - 21:30 (6H 30M)
 
 Hechos en vivo
@@ -226,6 +220,18 @@ Hechos en vivo
 
 Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
 
+14:00 - 15:00 (1H)
+
+Hechos Meridiano
+
+Hechos Meridiano
+
+15:00 - 21:30 (6H 30M)
+
+Hechos en vivo
+
+Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
+
 Sin transmisión disponible
 
 EN VIVO
@@ -241,6 +247,12 @@ Dramas de Familia
 
 Dramas de Familia
 
+12:00 - 00:00 (12H)
+
+Dramas de Familia
+
+Dramas de Familia
+
 Sin transmisión disponible
 
 EN VIVO
@@ -256,21 +268,15 @@ Infieles
 
 Infieles
 
+12:00 - 00:00 (12H)
+
+Infieles
+
+Infieles
+
 Sin transmisión disponible
 
 EN VIVO
-08:00 - 14:30 (6H 30M)
-
-En su punto con Baró
-
-En su punto con Baró
-
-14:30 - 16:00 (1H 30M)
-
-La cocina de María
-
-La cocina de María
-
 16:00 - 22:30 (6H 30M)
 
 En su punto con Baró
@@ -301,57 +307,21 @@ En su punto con Baró
 
 En su punto con Baró
 
+14:30 - 16:00 (1H 30M)
+
+La cocina de María
+
+La cocina de María
+
+16:00 - 22:30 (6H 30M)
+
+En su punto con Baró
+
+En su punto con Baró
+
 Sin transmisión disponible
 
 EN VIVO
-12:00 - 12:30 (30 MINS)
-
-Hechos Meridiano Yucatán
-
-Hechos Meridiano Yucatán
-
-12:30 - 13:00 (30 MINS)
-
-Hechos Meridiano Baja California
-
-Hechos Meridiano Baja California
-
-13:00 - 13:30 (30 MINS)
-
-Hechos Meridiano Veracruz
-
-Hechos Meridiano Veracruz
-
-13:30 - 14:00 (30 MINS)
-
-Hechos Meridiano Quintana Roo
-
-Hechos Meridiano Quintana Roo
-
-14:00 - 14:30 (30 MINS)
-
-Hechos Meridiano Tabasco
-
-Hechos Meridiano Tabasco
-
-14:30 - 15:00 (30 MINS)
-
-Hechos Meridiano Colima
-
-Hechos Meridiano Colima
-
-15:00 - 16:00 (1H)
-
-adn Noticias en Baja California
-
-adn Noticias en Baja California
-
-16:00 - 17:00 (1H)
-
-adn Noticias en Sinaloa
-
-adn Noticias en Sinaloa
-
 17:00 - 18:00 (1H)
 
 adn Noticias en Querétaro
@@ -366,4 +336,28 @@ adn Noticias Península
 
 19:00 - 20:00 (1H)
 
-Info 7 Hi
+Info 7 Hidalgo
+
+Info 7 Hidalgo
+
+20:00 - 20:45 (45 MINS)
+
+Hechos AM Jalisco
+
+Hechos AM Jalisco
+
+20:45 - 21:45 (1H)
+
+Info 7 Noche Jalisco
+
+Info 7 Noche Jalisco
+
+21:45 - 22:45 (1H)
+
+Info 7 Michoacán
+
+Info 7 Michoacán
+
+22:45 - 23:15 (30 MINS)
+
+Hechos Meridian
