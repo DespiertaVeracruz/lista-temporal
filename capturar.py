@@ -56,7 +56,33 @@ def main():
         pagina.goto(URL_PAGINA, wait_until="domcontentloaded", timeout=60000)
         pagina.wait_for_timeout(8000)
 
-        # La pagina abre en la guia de programacion: hay que entrar al canal.
+        # --- Exploracion: guardar como esta armada la guia (sin llaves) ---
+        try:
+            datos = pagina.evaluate("""() => {
+              const out = [];
+              document.querySelectorAll('img').forEach(i => {
+                const fila = i.closest('a,button,[role=button],[onclick],li,div');
+                out.push([
+                  i.alt || '',
+                  (i.src || '').split('?')[0],
+                  fila ? fila.tagName + ' ' + (fila.className || '').toString().slice(0, 60) : '',
+                  fila ? (fila.innerText || '').replace(/\\s+/g, ' ').slice(0, 80) : ''
+                ]);
+              });
+              return out;
+            }""")
+            with open("canales.txt", "w", encoding="utf-8") as f:
+                for d in datos:
+                    f.write(" | ".join(str(x) for x in d) + "\n")
+            html = pagina.content()
+            import re
+            html = re.sub(r"<script.*?</script>", "", html, flags=re.S)
+            html = re.sub(r"<style.*?</style>", "", html, flags=re.S)
+            with open("pagina.html", "w", encoding="utf-8") as f:
+                f.write(html)
+        except Exception as e:
+            print("No se pudo guardar la estructura:", e)
+        # ------------------------------------------------------------------
         for intento in (
             lambda: pagina.get_by_text("Hechos en vivo", exact=False).first.click(timeout=5000),
             lambda: pagina.get_by_text("Azteca Noticias", exact=False).first.click(timeout=5000),
