@@ -148,11 +148,11 @@ mdstrm.com/thumbs/live-stream/685c57312e388c0e9cacb4d8/preview.webp
 mdstrm.com/thumbs/live-stream/6a5edbfa3abc9ba70e1a2546/preview.webp
 mdstrm.com/thumbs/live-stream/6a345f859955089577c5a61c/preview.webp
 mdstrm.com/thumbs/live-stream/6759e2bae182783ceb3cebff/preview.webp
-thumbs.cdn.mdstrm.com/thumbs/live-stream/6759e2bae182783ceb3cebff/preview.webp
+thumbs.cdn.mdstrm.com/thumbs/live-stream/685c57312e388c0e9cacb4d8/preview.webp
 thumbs.cdn.mdstrm.com/thumbs/live-stream/683a80b644ba64f6068a51af/preview.webp
 thumbs.cdn.mdstrm.com/thumbs/live-stream/6a345f859955089577c5a61c/preview.webp
-thumbs.cdn.mdstrm.com/thumbs/live-stream/685c57312e388c0e9cacb4d8/preview.webp
 thumbs.cdn.mdstrm.com/thumbs/live-stream/6a5edbfa3abc9ba70e1a2546/preview.webp
+thumbs.cdn.mdstrm.com/thumbs/live-stream/6759e2bae182783ceb3cebff/preview.webp
 player.cdn.mdstrm.com/lightning_player/api.js
 player.cdn.mdstrm.com/lightning_player/v1.0.129/msp_6705_4c207855d58cb486e33e.js
 player.cdn.mdstrm.com/lightning_player/v1.0.129/msp_9977_1896f5ae13cc27cfc414.js
@@ -204,10 +204,6 @@ player.cdn.mdstrm.com/lightning_player/v1.0.129/msp_8339_ad600d2ea11cee73bffb.js
 player.cdn.mdstrm.com/lightning_player/v1.0.129/msp_1859_466b10cfabdfd1742110.js
 player.cdn.mdstrm.com/lightning_player/v1.0.129/msp_3787_b0c15eca9ff931d0e5d1.js
 player.cdn.mdstrm.com/lightning_player/v1.0.129/msp_2996_22beac0e0ec576ef207b.js
-player.cdn.mdstrm.com/lightning_player/v1.0.129/msp_400_f6f4b22f1bc061e38d67.js
-player.cdn.mdstrm.com/lightning_player/v1.0.129/msp_5932_6714a67501b49059a21d.js
-player.cdn.mdstrm.com/lightning_player/v1.0.129/msp_5851_436aace7913ef02f67e2.js
-player.cdn.mdstrm.com/lightning_player/v1.0.129/msp_6832_afa3acf94e9fe3fa8d6d.js
 player.cdn.mdstrm.com/lightning_player/v1.0.129/msp_9217_9d2549d53f618da3e304.js
 player.cdn.mdstrm.com/lightning_player/v1.0.129/msp_3176_fbadea7da331833d1741.js
 player.cdn.mdstrm.com/lightning_player/v1.0.129/msp_573_acc5491b1269b5e7a02c.js
@@ -218,19 +214,23 @@ player.cdn.mdstrm.com/lightning_player/v1.0.129/msp_5394_24640aadb320d3d499fc.js
 player.cdn.mdstrm.com/lightning_player/v1.0.129/msp_310_5f413d85bd3593823d71.js
 player.cdn.mdstrm.com/lightning_player/v1.0.129/msp_6724_566319c64c64b13ca114.js
 player.cdn.mdstrm.com/lightning_player/v1.0.129/msp_1438_cb65f45d54bca7859c9b.js
-player.cdn.mdstrm.com/lightning_player/v1.0.129/msp_5594_e0269f9e3f52ad3ab948.js
 platform.s-mdstrm.com/js/lib/streamsense.js
+player.cdn.mdstrm.com/lightning_player/v1.0.129/msp_5594_e0269f9e3f52ad3ab948.js
+player.cdn.mdstrm.com/lightning_player/v1.0.129/msp_400_f6f4b22f1bc061e38d67.js
+player.cdn.mdstrm.com/lightning_player/v1.0.129/msp_5932_6714a67501b49059a21d.js
+player.cdn.mdstrm.com/lightning_player/v1.0.129/msp_5851_436aace7913ef02f67e2.js
+player.cdn.mdstrm.com/lightning_player/v1.0.129/msp_6832_afa3acf94e9fe3fa8d6d.js
 mdstrm.com/live-stream-playlist/685c57312e388c0e9cacb4d8.m3u8
 metrics.mdstrm.com/inbound/v1/event/register
 player.cdn.mdstrm.com/lightning_player/v1.0.129/msp_9592_8532431f6bedc976444d.js
 player.cdn.mdstrm.com/lightning_player/v1.0.129/msp_2605_610a493e92f69b25af5d.js
-us-b4-p-e-zs14.cdn.mdstrm.com/live-stream-gdai/685c57312e388c0e9cacb4d8/linear/hls/pa/event/msyVvVGhRpGFz0uwDdACsQ/stream/6118acf2-6876-4806-bf9b-10929a984670:DLS/master.m3u8
+us-b4-p-e-zs14.cdn.mdstrm.com/live-stream-gdai/685c57312e388c0e9cacb4d8/linear/hls/pa/event/msyVvVGhRpGFz0uwDdACsQ/stream/890a0b45-c899-4a63-8a65-3683ae337b5c:MRN2/master.m3u8
 mdstrm.com/ads/68debde36a07728b75514adc/map.xml
-us-b4-p-e-zs14.cdn.mdstrm.com/live-stream-gdai/685c57312e388c0e9cacb4d8/linear/hls/pa/event/msyVvVGhRpGFz0uwDdACsQ/stream/6118acf2-6876-4806-bf9b-10929a984670:DLS/variant/a5f1a51aa550e3bfbc61db1146a1bb08/bandwidth/2787400.m3u8
-us-b4-p-e-zs14.cdn.mdstrm.com/live-stream-secure/685c57312e388c0e9cacb4d8/media_2650_20261206T172605_91207.ts
-us-b4-p-e-zs14.cdn.mdstrm.com/live-stream-secure/685c57312e388c0e9cacb4d8/media_2650_20261206T172611_91208.ts
-us-b4-p-e-zs14.cdn.mdstrm.com/live-stream-secure/685c57312e388c0e9cacb4d8/media_2650_20261206T172617_91209.ts
-us-b4-p-e-zs14.cdn.mdstrm.com/live-stream-secure/685c57312e388c0e9cacb4d8/media_2650_20261206T172623_91210.ts
-us-b4-p-e-zs14.cdn.mdstrm.com/live-stream-secure/685c57312e388c0e9cacb4d8/media_2650_20261206T172629_91211.ts
+us-b4-p-e-zs14.cdn.mdstrm.com/live-stream-gdai/685c57312e388c0e9cacb4d8/linear/hls/pa/event/msyVvVGhRpGFz0uwDdACsQ/stream/890a0b45-c899-4a63-8a65-3683ae337b5c:MRN2/variant/a5f1a51aa550e3bfbc61db1146a1bb08/bandwidth/2787400.m3u8
+us-b4-p-e-zs14.cdn.mdstrm.com/live-stream-secure/685c57312e388c0e9cacb4d8/media_2650_20261206T175041_91453.ts
+us-b4-p-e-zs14.cdn.mdstrm.com/live-stream-secure/685c57312e388c0e9cacb4d8/media_2650_20261206T175047_91454.ts
+us-b4-p-e-zs14.cdn.mdstrm.com/live-stream-secure/685c57312e388c0e9cacb4d8/media_2650_20261206T175053_91455.ts
+us-b4-p-e-zs14.cdn.mdstrm.com/live-stream-secure/685c57312e388c0e9cacb4d8/media_2650_20261206T175059_91456.ts
+us-b4-p-e-zs14.cdn.mdstrm.com/live-stream-secure/685c57312e388c0e9cacb4d8/media_2650_20261206T175105_91457.ts
 
 Enlaces con llave encontrados: 1
