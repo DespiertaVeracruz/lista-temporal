@@ -19,6 +19,12 @@ GRUPO = "TV Azteca"
 # Nombres que NO son canales (logos del encabezado).
 EXCLUIR = {"TV Azteca En Vivo"}
 
+# Canales con direccion directa: (nombre, numero que sale en /watch/live/<numero>)
+CANALES_DIRECTOS = [
+    ("Azteca 7", "67da2962c4eed1a805b30e61"),
+]
+URL_DIRECTA = "https://envivo.tvazteca.com/watch/live/%s"
+
 SELECTORES_PLAY = [
     'button[aria-label*="eproducir" i]',
     'button[aria-label*="play" i]',
@@ -72,7 +78,7 @@ def volcar_estructura(pagina, prefijo):
         print("No se pudo volcar", prefijo, e)
 
 
-def capturar_canal(contexto, nombre, canal_id, volcar=False):
+def capturar_canal(contexto, nombre, canal_id, volcar=False, directo=False):
     pagina = contexto.new_page()
     hallados = []
 
@@ -81,21 +87,27 @@ def capturar_canal(contexto, nombre, canal_id, volcar=False):
         ruta = urlsplit(u).path
         if (
             "live-stream-playlist" in ruta
-            and canal_id in ruta
+            and (directo or canal_id in ruta)
             and "access_token=" in u
         ):
             hallados.append(u)
 
     pagina.on("request", al_pedir)
     try:
-        pagina.goto(URL_PAGINA, wait_until="domcontentloaded", timeout=60000)
-        pagina.wait_for_timeout(6000)
-        boton = pagina.locator(
-            "button", has=pagina.locator("img[src*='%s']" % canal_id)
-        ).first
-        boton.scroll_into_view_if_needed(timeout=8000)
-        boton.click(timeout=8000)
-        pagina.wait_for_timeout(8000)
+        if directo:
+            pagina.goto(
+                URL_DIRECTA % canal_id, wait_until="domcontentloaded", timeout=60000
+            )
+            pagina.wait_for_timeout(10000)
+        else:
+            pagina.goto(URL_PAGINA, wait_until="domcontentloaded", timeout=60000)
+            pagina.wait_for_timeout(6000)
+            boton = pagina.locator(
+                "button", has=pagina.locator("img[src*='%s']" % canal_id)
+            ).first
+            boton.scroll_into_view_if_needed(timeout=8000)
+            boton.click(timeout=8000)
+            pagina.wait_for_timeout(8000)
 
         if not hallados:
             for selector in SELECTORES_PLAY:
@@ -112,6 +124,11 @@ def capturar_canal(contexto, nombre, canal_id, volcar=False):
 
         if volcar:
             volcar_estructura(pagina, "reproductor")
+        if not hallados:
+            try:
+                pagina.screenshot(path="fallo_%s.png" % canal_id)
+            except Exception:
+                pass
     except Exception as e:
         print("Fallo", nombre, ":", e)
     finally:
@@ -162,6 +179,16 @@ def main():
         for i, (nombre, canal_id) in enumerate(canales):
             url = capturar_canal(contexto, nombre, canal_id, volcar=(i == 0))
             informe.append("%s (%s): %s" % (nombre, canal_id, "OK" if url else "FALLO"))
+            if url:
+                resultados[nombre] = (canal_id, url)
+
+        for nombre, canal_id in CANALES_DIRECTOS:
+            if nombre not in [c[0] for c in canales]:
+                canales.append((nombre, canal_id))
+            url = capturar_canal(contexto, nombre, canal_id, directo=True)
+            informe.append(
+                "%s (%s, directo): %s" % (nombre, canal_id, "OK" if url else "FALLO")
+            )
             if url:
                 resultados[nombre] = (canal_id, url)
 
