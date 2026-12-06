@@ -56,6 +56,19 @@ def main():
         pagina.goto(URL_PAGINA, wait_until="domcontentloaded", timeout=60000)
         pagina.wait_for_timeout(8000)
 
+        # La pagina abre en la guia de programacion: hay que entrar al canal.
+        for intento in (
+            lambda: pagina.get_by_text("Hechos en vivo", exact=False).first.click(timeout=5000),
+            lambda: pagina.get_by_text("Azteca Noticias", exact=False).first.click(timeout=5000),
+            lambda: pagina.get_by_role("link", name="En vivo").first.click(timeout=5000),
+        ):
+            try:
+                intento()
+                break
+            except Exception:
+                continue
+        pagina.wait_for_timeout(8000)
+
         # Si el video no arranca solo, intentamos darle play.
         if not enlaces:
             for selector in SELECTORES_PLAY:
