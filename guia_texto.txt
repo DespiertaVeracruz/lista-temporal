@@ -28,21 +28,15 @@ en vivo
 
 AHORA
 
-11:30
-
 12:00
 
 12:30
 
 13:00
 
+13:30
+
 EN VIVO
-10:00 - 12:00 (2H)
-
-Esta Mañana Contigo con Brenda Peña
-
-Esta Mañana Contigo con Brenda Peña
-
 12:00 - 13:00 (1H)
 
 adn Noticias con Max Espejel
@@ -235,12 +229,6 @@ Azteca Noticias es el canal de noticias en vivo que informa la actualidad de Mé
 Sin transmisión disponible
 
 EN VIVO
-00:00 - 12:00 (12H)
-
-Dramas de Familia
-
-Dramas de Familia
-
 12:00 - 00:00 (12H)
 
 Dramas de Familia
@@ -256,12 +244,6 @@ Dramas de Familia
 Sin transmisión disponible
 
 EN VIVO
-00:00 - 12:00 (12H)
-
-Infieles
-
-Infieles
-
 12:00 - 00:00 (12H)
 
 Infieles
@@ -322,12 +304,6 @@ En su punto con Baró
 Sin transmisión disponible
 
 EN VIVO
-11:30 - 12:00 (30 MINS)
-
-Hechos Meridiano Torreón
-
-Hechos Meridiano Torreón
-
 12:00 - 12:30 (30 MINS)
 
 Hechos Meridiano Yucatán
@@ -368,4 +344,26 @@ Hechos Meridiano Colima
 
 adn Noticias en Baja California
 
-adn
+adn Noticias en Baja California
+
+16:00 - 17:00 (1H)
+
+adn Noticias en Sinaloa
+
+adn Noticias en Sinaloa
+
+17:00 - 18:00 (1H)
+
+adn Noticias en Querétaro
+
+adn Noticias en Querétaro
+
+18:00 - 19:00 (1H)
+
+adn Noticias Península
+
+adn Noticias Península
+
+19:00 - 20:00 (1H)
+
+Info 7 Hi

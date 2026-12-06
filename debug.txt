@@ -10,3 +10,4 @@ Mundo Sorprendente TV (6719b8b862e13bd63c85325f): OK
 Historias de Vida (6a5edb21023aba100ce35791): OK
 Azteca Internacional (65a1d2fd7e7f14355550d570): OK
 Nitro by TV Azteca Deportes (6994be4d5caab0723aaab37c): OK
+Azteca 7 (67da2962c4eed1a805b30e61, directo): FALLO
