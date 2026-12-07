@@ -27,7 +27,7 @@ EN VIVO
 
 SELECCIONADO
 
-adn Noticias con Tania Gómez
+Marcaje Personal
 
 Hechos en vivo
 
@@ -37,11 +37,11 @@ Dramas de Familia
 
 Infieles
 
-En su punto con Baró
+La cocina de María
 
 Puro Antojo
 
-adn Noticias en Querétaro
+Primera Línea Cd. Juárez
 
 RegionalNews México
 
@@ -53,7 +53,7 @@ Mundo Sorprendente TV
 
 Historias de Vida
 
-Mujeres Rompiendo el Silencio
+La Resolana
 
 Azteca Internacional
 
@@ -61,11 +61,11 @@ Rumbo a la meta
 
 Nitro by TV Azteca Deportes
 
-adn Noticias con Tania Gómez
+Marcaje Personal
 EN VIVO
 adn Noticias
-17:00 - 18:00
-1H
+23:30 - 00:00
+30 MINS
 Políticas de privacidad
 © 2026
-v1.0.1167
+v1.0.1168

@@ -28,57 +28,15 @@ en vivo
 
 AHORA
 
-17:30
+23:30
 
-18:00
+00:00
 
-18:30
+00:30
 
-19:00
+01:00
 
 EN VIVO
-17:00 - 18:00 (1H)
-
-adn Noticias con Tania Gómez
-
-adn Noticias con Tania Gómez
-
-18:00 - 19:00 (1H)
-
-adn Noticias con Max Espejel
-
-adn Noticias con Max Espejel
-
-19:00 - 20:00 (1H)
-
-Ciudad Desnuda con Tania Gómez
-
-Ciudad Desnuda con Tania Gómez
-
-20:00 - 21:00 (1H)
-
-Es Noticia con Brenda Peña
-
-Es Noticia con Brenda Peña
-
-21:00 - 22:00 (1H)
-
-Sala de Guerra
-
-Sala de Guerra
-
-22:00 - 22:30 (30 MINS)
-
-Marcaje Personal
-
-Marcaje Personal
-
-22:30 - 23:30 (1H)
-
-Es Noticia con Brenda Peña
-
-Es Noticia con Brenda Peña
-
 23:30 - 00:00 (30 MINS)
 
 Marcaje Personal
@@ -175,21 +133,51 @@ adn Noticias con Alejandro Brofft y Claudia Echeverry
 
 adn Noticias con Alejandro Brofft y Claudia Echeverry
 
+17:00 - 18:00 (1H)
+
+adn Noticias con Otoniel Martínez
+
+adn Noticias con Otoniel Martínez
+
+18:00 - 19:00 (1H)
+
+adn Noticias con Brenda Peña
+
+adn Noticias con Brenda Peña
+
+19:00 - 20:00 (1H)
+
+Ciudad Desnuda Con Yunué Cuevas y Silvana Rebolledo
+
+Ciudad Desnuda Con Yunué Cuevas y Silvana Rebolledo
+
+20:00 - 21:00 (1H)
+
+Noticias en Red con Juan Manuel Jiménez
+
+Noticias en Red con Juan Manuel Jiménez
+
+21:00 - 22:00 (1H)
+
+Es Noticia con Lucy Bravo
+
+Es Noticia con Lucy Bravo
+
+22:00 - 22:30 (30 MINS)
+
+Noticias República MX con Roberto Ruíz
+
+Noticias República MX con Roberto Ruíz
+
+22:30 - 23:00 (30 MINS)
+
+Mesa República Mx (Repetición)
+
+Mesa República Mx (Repetición)
+
 Sin transmisión disponible
 
 EN VIVO
-15:00 - 21:30 (6H 30M)
-
-Hechos en vivo
-
-Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
-
-21:30 - 23:15 (1H 45M)
-
-Hechos en vivo
-
-Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
-
 23:15 - 05:50 (6H 35M)
 
 Hechos en vivo
@@ -232,6 +220,18 @@ Hechos en vivo
 
 Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
 
+21:30 - 22:30 (1H)
+
++Hechos
+
++Hechos trae para ti la mejor información.
+
+22:30 - 23:15 (45 MINS)
+
+Hechos con Javier Alatorre
+
+Hechos con Javier Alatorre
+
 Sin transmisión disponible
 
 EN VIVO
@@ -277,12 +277,6 @@ Infieles
 Sin transmisión disponible
 
 EN VIVO
-16:00 - 22:30 (6H 30M)
-
-En su punto con Baró
-
-En su punto con Baró
-
 22:30 - 00:00 (1H 30M)
 
 La cocina de María
@@ -319,45 +313,55 @@ En su punto con Baró
 
 En su punto con Baró
 
+22:30 - 00:00 (1H 30M)
+
+La cocina de María
+
+La cocina de María
+
 Sin transmisión disponible
 
 EN VIVO
-17:00 - 18:00 (1H)
+23:15 - 00:00 (45 MINS)
 
-adn Noticias en Querétaro
+Primera Línea Cd. Juárez
 
-adn Noticias en Querétaro
+Primera Línea Cd. Juárez
 
-18:00 - 19:00 (1H)
+00:00 - 01:00 (1H)
 
-adn Noticias Península
+adn Noticias en Bajío
 
-adn Noticias Península
+adn Noticias en Bajío
 
-19:00 - 20:00 (1H)
+01:00 - 02:00 (1H)
 
-Info 7 Hidalgo
+Info 7 Noche Michoacán
 
-Info 7 Hidalgo
+Info 7 Noche Michoacán
 
-20:00 - 20:45 (45 MINS)
+02:00 - 02:45 (45 MINS)
 
-Hechos AM Jalisco
+Primera Línea León
 
-Hechos AM Jalisco
+Primera Línea León
 
-20:45 - 21:45 (1H)
+02:45 - 03:30 (45 MINS)
 
-Info 7 Noche Jalisco
+Hechos AM León
 
-Info 7 Noche Jalisco
+Hechos AM León
 
-21:45 - 22:45 (1H)
+03:30 - 04:15 (45 MINS)
 
-Info 7 Michoacán
+Hechos AM Veracruz
 
-Info 7 Michoacán
+Hechos AM Veracruz
 
-22:45 - 23:15 (30 MINS)
+04:15 - 05:00 (45 MINS)
 
-Hechos Meridian
+Primera Línea Jalisco
+
+Primera Línea Jalisco
+
+05:00 - 05:30
