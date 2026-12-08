@@ -27,7 +27,7 @@ EN VIVO
 
 SELECCIONADO
 
-A Quien Corresponda
+Programa disponible solo por TV
 
 Hechos en vivo
 
@@ -41,31 +41,31 @@ En su punto con Baró
 
 Puro Antojo
 
-Hechos AM Jalisco
+Hechos AM León
 
 RegionalNews México
 
 Migajeros
 
-El Casting
+En la piel de…
 
 Mundo Sorprendente TV
 
 Historias de Vida
 
-Venga La Alegría
+Rutas de la Vida
 
 Azteca Internacional
 
-La Entrevista de 24: Deportes
+Yoga y tú
 
 Nitro by TV Azteca Deportes
 
-A Quien Corresponda
+Programa disponible solo por TV
 EN VIVO
 adn Noticias
-12:00 - 12:30
-30 MINS
+01:00 - 05:00
+4H
 Políticas de privacidad
 © 2026
-v1.0.1168
+v1.0.1171
