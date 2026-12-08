@@ -27,7 +27,7 @@ EN VIVO
 
 SELECCIONADO
 
-Programa disponible solo por TV
+adn Noticias con Alejandro Brofft y Claudia Echeverry
 
 Hechos en vivo
 
@@ -41,31 +41,31 @@ En su punto con Baró
 
 Puro Antojo
 
-Hechos AM León
+Hechos Meridiano Edomex
 
 RegionalNews México
 
 Migajeros
 
-En la piel de…
+Una región con magia
 
 Mundo Sorprendente TV
 
 Historias de Vida
 
-Rutas de la Vida
+Acércate a Rocío
 
 Azteca Internacional
 
-Yoga y tú
+Azteca Fit
 
 Nitro by TV Azteca Deportes
 
-Programa disponible solo por TV
+adn Noticias con Alejandro Brofft y Claudia Echeverry
 EN VIVO
 adn Noticias
-01:00 - 05:00
-4H
+16:00 - 17:00
+1H
 Políticas de privacidad
 © 2026
-v1.0.1171
+v1.0.1173
