@@ -28,93 +28,15 @@ en vivo
 
 AHORA
 
-16:30
+02:30
 
-17:00
+03:00
 
-17:30
+03:30
 
-18:00
+04:00
 
 EN VIVO
-16:00 - 17:00 (1H)
-
-adn Noticias con Alejandro Brofft y Claudia Echeverry
-
-adn Noticias con Alejandro Brofft y Claudia Echeverry
-
-17:00 - 18:00 (1H)
-
-adn Noticias con Otoniel Martínez
-
-adn Noticias con Otoniel Martínez
-
-18:00 - 19:00 (1H)
-
-adn Noticias con Brenda Peña
-
-adn Noticias con Brenda Peña
-
-19:00 - 20:00 (1H)
-
-Ciudad Desnuda Con Yunué Cuevas y Silvana Rebolledo
-
-Ciudad Desnuda Con Yunué Cuevas y Silvana Rebolledo
-
-20:00 - 21:00 (1H)
-
-Noticias en Red con Juan Manuel Jiménez
-
-Noticias en Red con Juan Manuel Jiménez
-
-21:00 - 22:00 (1H)
-
-Es Noticia con Lucy Bravo
-
-Es Noticia con Lucy Bravo
-
-22:00 - 22:30 (30 MINS)
-
-Noticias República MX con Roberto Ruíz
-
-Noticias República MX con Roberto Ruíz
-
-22:30 - 23:00 (30 MINS)
-
-Mesa República Mx (Repetición)
-
-Mesa República Mx (Repetición)
-
-23:00 - 23:30 (30 MINS)
-
-Todo Personal
-
-Todo Personal
-
-23:30 - 00:00 (30 MINS)
-
-Gabinete de sombra
-
-Gabinete de sombra
-
-00:00 - 00:15 (15 MINS)
-
-La Entrevista con Sarmiento
-
-La Entrevista con Sarmiento
-
-00:15 - 00:30 (15 MINS)
-
-Nombres, Nombres y Nombres
-
-Nombres, Nombres y Nombres
-
-00:30 - 01:00 (30 MINS)
-
-México Bravo
-
-México Bravo
-
 01:00 - 05:00 (4H)
 
 Programa disponible solo por TV
@@ -187,27 +109,93 @@ Es Tendencia Con José Luis Mora
 
 Es Tendencia Con José Luis Mora
 
+16:00 - 17:00 (1H)
+
+adn Noticias con Alejandro Brofft y Claudia Echeverry
+
+adn Noticias con Alejandro Brofft y Claudia Echeverry
+
+17:00 - 18:00 (1H)
+
+adn Noticias con Otoniel Martínez
+
+adn Noticias con Otoniel Martínez
+
+18:00 - 19:00 (1H)
+
+adn Noticias
+
+adn Noticias
+
+19:00 - 20:00 (1H)
+
+Ciudad Desnuda Con Yunué Cuevas y Silvana Rebolledo
+
+Ciudad Desnuda Con Yunué Cuevas y Silvana Rebolledo
+
+20:00 - 21:00 (1H)
+
+Noticias en Red con Juan Manuel Jiménez
+
+Noticias en Red con Juan Manuel Jiménez
+
+21:00 - 22:00 (1H)
+
+Es Noticia con Lucy Bravo
+
+Es Noticia con Lucy Bravo
+
+22:00 - 22:30 (30 MINS)
+
+Noticias República MX con Roberto Ruíz
+
+Noticias República MX con Roberto Ruíz
+
+22:30 - 23:00 (30 MINS)
+
+Mesa República Mx (Repetición)
+
+Mesa República Mx (Repetición)
+
+23:00 - 23:30 (30 MINS)
+
+Todo Personal
+
+Todo Personal
+
+23:30 - 00:00 (30 MINS)
+
+Noticias República MX con Roberto Ruíz (Repetición)
+
+Noticias República MX con Roberto Ruíz (Repetición)
+
+00:00 - 00:15 (15 MINS)
+
+La Billetera
+
+La Billetera
+
+00:15 - 00:30 (15 MINS)
+
+Índice Económico
+
+Índice Económico
+
+00:30 - 01:00 (30 MINS)
+
+Programa disponible solo por TV
+
+Programa disponible solo por TV
+
+01:00 - 05:00 (4H)
+
+Programa disponible solo por TV
+
+Programa disponible solo por TV
+
 Sin transmisión disponible
 
 EN VIVO
-15:00 - 21:30 (6H 30M)
-
-Hechos en vivo
-
-Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
-
-21:30 - 22:30 (1H)
-
-+Hechos
-
-+Hechos trae para ti la mejor información.
-
-22:30 - 23:15 (45 MINS)
-
-Hechos con Javier Alatorre
-
-Hechos con Javier Alatorre
-
 23:15 - 05:50 (6H 35M)
 
 Hechos en vivo
@@ -250,15 +238,27 @@ Hechos en vivo
 
 Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
 
+21:30 - 22:30 (1H)
+
++Hechos
+
++Hechos trae para ti la mejor información.
+
+22:30 - 23:15 (45 MINS)
+
+Hechos con Javier Alatorre
+
+Hechos con Javier Alatorre
+
+23:15 - 05:50 (6H 35M)
+
+Hechos en vivo
+
+Hechos en vivo
+
 Sin transmisión disponible
 
 EN VIVO
-12:00 - 00:00 (12H)
-
-Dramas de Familia
-
-Dramas de Familia
-
 00:00 - 12:00 (12H)
 
 Dramas de Familia
@@ -271,15 +271,15 @@ Dramas de Familia
 
 Dramas de Familia
 
+00:00 - 12:00 (12H)
+
+Dramas de Familia
+
+Dramas de Familia
+
 Sin transmisión disponible
 
 EN VIVO
-12:00 - 00:00 (12H)
-
-Infieles
-
-Infieles
-
 00:00 - 12:00 (12H)
 
 Infieles
@@ -292,21 +292,15 @@ Infieles
 
 Infieles
 
+00:00 - 12:00 (12H)
+
+Infieles
+
+Infieles
+
 Sin transmisión disponible
 
 EN VIVO
-16:00 - 22:30 (6H 30M)
-
-En su punto con Baró
-
-En su punto con Baró
-
-22:30 - 00:00 (1H 30M)
-
-La cocina de María
-
-La cocina de María
-
 00:00 - 06:30 (6H 30M)
 
 En su punto con Baró
@@ -331,34 +325,53 @@ La cocina de María
 
 La cocina de María
 
+16:00 - 22:30 (6H 30M)
+
+En su punto con Baró
+
+En su punto con Baró
+
+22:30 - 00:00 (1H 30M)
+
+La cocina de María
+
+La cocina de María
+
+00:00 - 06:30 (6H 30M)
+
+En su punto con Baró
+
+En su punto con Baró
+
 Sin transmisión disponible
 
 EN VIVO
-16:30 - 17:00 (30 MINS)
+02:45 - 03:30 (45 MINS)
 
-Hechos Meridiano Edomex
+Hechos AM León
 
-Hechos Meridiano Edomex
+Hechos AM León
 
-17:00 - 17:30 (30 MINS)
+03:30 - 04:15 (45 MINS)
 
-Hechos Meridiano Bajío
+Hechos AM Veracruz
 
-Hechos Meridiano Bajío
+Hechos AM Veracruz
 
-17:30 - 18:00 (30 MINS)
+04:15 - 05:00 (45 MINS)
 
-Hechos Meridiano Michoacán
+Primera Línea Jalisco
 
-Hechos Meridiano Michoacán
+Primera Línea Jalisco
 
-18:00 - 18:30 (30 MINS)
+05:00 - 05:45 (45 MINS)
 
-Hechos Meridiano Zacatecas
+Hechos AM Jalisco
 
-Hechos Meridiano Zacatecas
+Hechos AM Jalisco
 
-18:30 - 19:00 (30 MINS)
+05:45 - 06:30 (45 MINS)
 
-Hechos Meridiano Aguascalientes
+Hechos Primera Línea Puebla
 
+Hechos Prime
