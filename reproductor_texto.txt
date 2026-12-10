@@ -23,11 +23,11 @@ EN VIVO
 Señales
 
 EN VIVO
-11
+12
 
 SELECCIONADO
 
-Noticias en Red con Juan Manuel Jiménez
+Es Tendencia Con José Luis Mora
 
 Hechos en vivo
 
@@ -37,35 +37,39 @@ Dramas de Familia
 
 Infieles
 
-En su punto con Baró
+La cocina de María
 
 Puro Antojo
 
-Hechos Meridiano Hidalgo
+Hechos AM Baja California
 
 RegionalNews México
 
 Migajeros
 
-El Casting
+En la piel de…
 
 Mundo Sorprendente TV
 
 Historias de Vida
 
-Rutas de la Vida
+Al Extremo
 
 Azteca Internacional
 
-El Asado
+Programa disponible solo por TV
+
+Digital Test
+
+Yoga y tú
 
 Nitro by TV Azteca Deportes
 
-Noticias en Red con Juan Manuel Jiménez
+Es Tendencia Con José Luis Mora
 EN VIVO
 adn Noticias
-20:00 - 21:00
+15:00 - 16:00
 1H
 Políticas de privacidad
 © 2026
-v1.0.1177
+v1.0.1179

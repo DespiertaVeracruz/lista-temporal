@@ -28,15 +28,45 @@ en vivo
 
 AHORA
 
-20:00
+15:30
 
-20:30
+16:00
 
-21:00
+16:30
 
-21:30
+17:00
 
 EN VIVO
+15:00 - 16:00 (1H)
+
+Es Tendencia Con José Luis Mora
+
+Es Tendencia Con José Luis Mora
+
+16:00 - 17:00 (1H)
+
+adn Noticias con Alejandro Brofft y Claudia Echeverry
+
+adn Noticias con Alejandro Brofft y Claudia Echeverry
+
+17:00 - 18:00 (1H)
+
+adn Noticias con Otoniel Martínez
+
+adn Noticias con Otoniel Martínez
+
+18:00 - 19:00 (1H)
+
+adn Noticias con Tania Gómez
+
+adn Noticias con Tania Gómez
+
+19:00 - 20:00 (1H)
+
+Ciudad Desnuda Con Yunué Cuevas y Silvana Rebolledo
+
+Ciudad Desnuda Con Yunué Cuevas y Silvana Rebolledo
+
 20:00 - 21:00 (1H)
 
 Noticias en Red con Juan Manuel Jiménez
@@ -69,21 +99,15 @@ Todo Personal
 
 23:30 - 00:00 (30 MINS)
 
-Noticias República MX con Roberto Ruíz (Repetición)
+30 Minutos con ATYPICAL Te Ve
 
-Noticias República MX con Roberto Ruíz (Repetición)
+30 Minutos con ATYPICAL Te Ve
 
-00:00 - 00:15 (15 MINS)
+00:00 - 00:30 (30 MINS)
 
-La Billetera
+Desde las Cámaras
 
-La Billetera
-
-00:15 - 00:30 (15 MINS)
-
-Índice Económico
-
-Índice Económico
+Desde las Cámaras
 
 00:30 - 01:00 (30 MINS)
 
@@ -157,36 +181,6 @@ Tren del Meme con Valentina Rodríguez y Hernán Hochtrasser
 
 Tren del Meme con Valentina Rodríguez y Hernán Hochtrasser
 
-15:00 - 16:00 (1H)
-
-Es Tendencia Con José Luis Mora
-
-Es Tendencia Con José Luis Mora
-
-16:00 - 17:00 (1H)
-
-adn Noticias con Alejandro Brofft y Claudia Echeverry
-
-adn Noticias con Alejandro Brofft y Claudia Echeverry
-
-17:00 - 18:00 (1H)
-
-adn Noticias con Otoniel Martínez
-
-adn Noticias con Otoniel Martínez
-
-18:00 - 19:00 (1H)
-
-adn Noticias con Tania Gómez
-
-adn Noticias con Tania Gómez
-
-19:00 - 20:00 (1H)
-
-Ciudad Desnuda Con Yunué Cuevas y Silvana Rebolledo
-
-Ciudad Desnuda Con Yunué Cuevas y Silvana Rebolledo
-
 Sin transmisión disponible
 
 EN VIVO
@@ -244,12 +238,6 @@ Hechos Meridiano
 
 Hechos Meridiano
 
-15:00 - 21:30 (6H 30M)
-
-Hechos en vivo
-
-Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
-
 Sin transmisión disponible
 
 EN VIVO
@@ -295,6 +283,12 @@ Infieles
 Sin transmisión disponible
 
 EN VIVO
+14:30 - 16:00 (1H 30M)
+
+La cocina de María
+
+La cocina de María
+
 16:00 - 22:30 (6H 30M)
 
 En su punto con Baró
@@ -331,31 +325,47 @@ La cocina de María
 
 La cocina de María
 
-16:00 - 22:30 (6H 30M)
-
-En su punto con Baró
-
-En su punto con Baró
-
 Sin transmisión disponible
 
 EN VIVO
-20:00 - 20:30 (30 MINS)
+15:00 - 15:45 (45 MINS)
 
-Hechos Meridiano Hidalgo
+Hechos AM Baja California
 
-Hechos Meridiano Hidalgo
+Hechos AM Baja California
 
-20:30 - 21:00 (30 MINS)
+15:45 - 16:30 (45 MINS)
 
-Hechos Meridiano Jalisco
+Primera Línea León
 
-Hechos Meridiano Jalisco
+Primera Línea León
 
-21:00 - 21:30 (30 MINS)
+16:30 - 17:00 (30 MINS)
 
-Hechos Meridiano Querétaro
+Hechos Meridiano Edomex
 
-Hechos Meridiano Querétaro
+Hechos Meridiano Edomex
 
-21:30 - 22:
+17:00 - 17:30 (30 MINS)
+
+Hechos Meridiano Bajío
+
+Hechos Meridiano Bajío
+
+17:30 - 18:00 (30 MINS)
+
+Hechos Meridiano Michoacán
+
+Hechos Meridiano Michoacán
+
+18:00 - 18:30 (30 MINS)
+
+Hechos Meridiano Zacatecas
+
+Hechos Meridiano Zacatecas
+
+18:30 - 19:00 (30 MINS)
+
+Hechos Meridiano Aguascalientes
+
+Hechos Meridiano Ag
