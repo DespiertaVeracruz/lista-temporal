@@ -27,7 +27,7 @@ EN VIVO
 
 SELECCIONADO
 
-Programa disponible solo por TV
+Noticias en Red con Juan Manuel Jiménez
 
 Hechos en vivo
 
@@ -41,19 +41,19 @@ En su punto con Baró
 
 Puro Antojo
 
-Hechos AM León
+Hechos Meridiano Hidalgo
 
 RegionalNews México
 
 Migajeros
 
-En la piel de…
+El Casting
 
 Mundo Sorprendente TV
 
 Historias de Vida
 
-Mujeres Rompiendo el Silencio
+Rutas de la Vida
 
 Azteca Internacional
 
@@ -61,11 +61,11 @@ El Asado
 
 Nitro by TV Azteca Deportes
 
-Programa disponible solo por TV
+Noticias en Red con Juan Manuel Jiménez
 EN VIVO
 adn Noticias
-01:00 - 05:00
-4H
+20:00 - 21:00
+1H
 Políticas de privacidad
 © 2026
-v1.0.1174
+v1.0.1177
