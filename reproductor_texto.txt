@@ -23,13 +23,13 @@ EN VIVO
 Señales
 
 EN VIVO
-12
+11
 
 SELECCIONADO
 
-Así Amanece con Leonardo Curzio
+Programa disponible solo por TV
 
-Hechos AM
+Hechos en vivo
 
 Azteca Noticias
 
@@ -37,39 +37,35 @@ Dramas de Familia
 
 Infieles
 
-La cocina de María
+En su punto con Baró
 
 Puro Antojo
 
-Info 7 Noche Michoacán
+Hechos AM Puebla
 
 RegionalNews México
 
 Migajeros
 
-El Casting
+En la piel de…
 
 Mundo Sorprendente TV
 
 Historias de Vida
 
-Hechos AM
+Rutas de la Vida
 
 Azteca Internacional
 
-Rosita Fresita
-
-Digital Test
-
-Deporte Gourmet
+Yoga y tú
 
 Nitro by TV Azteca Deportes
 
-Así Amanece con Leonardo Curzio
+Programa disponible solo por TV
 EN VIVO
 adn Noticias
-07:00 - 08:00
-1H
+01:00 - 05:00
+4H
 Políticas de privacidad
 © 2026
-v1.0.1181
+v1.0.1182
