@@ -28,123 +28,15 @@ en vivo
 
 AHORA
 
-03:00
+21:30
 
-03:30
+22:00
 
-04:00
+22:30
 
-04:30
+23:00
 
 EN VIVO
-01:00 - 05:00 (4H)
-
-Programa disponible solo por TV
-
-Programa disponible solo por TV
-
-05:00 - 05:30 (30 MINS)
-
-Programa disponible solo por TV
-
-Programa disponible solo por TV
-
-05:30 - 07:00 (1H 30M)
-
-Programa disponible solo por TV
-
-Programa disponible solo por TV
-
-07:00 - 07:30 (30 MINS)
-
-Noticias República MX (Repetición)
-
-Noticias República MX (Repetición)
-
-07:30 - 08:00 (30 MINS)
-
-Mesa República MX (Repetición)
-
-Mesa República MX (Repetición)
-
-08:00 - 09:00 (1H)
-
-Hechos Sábado
-
-Hechos Sábado
-
-09:00 - 10:00 (1H)
-
-adn Noticias con Óscar Hernández
-
-adn Noticias con Óscar Hernández
-
-10:00 - 12:00 (2H)
-
-Esta Mañana Contigo con Brenda Peña
-
-Esta Mañana Contigo con Brenda Peña
-
-12:00 - 13:00 (1H)
-
-adn Noticias con Max Espejel
-
-adn Noticias con Max Espejel
-
-13:00 - 14:00 (1H)
-
-Extra Noticias
-
-Extra Noticias
-
-14:00 - 15:00 (1H)
-
-Es Tendencia con Max Espejel
-
-Es Tendencia con Max Espejel
-
-15:00 - 16:00 (1H)
-
-adn Noticias con Tania Gómez
-
-adn Noticias con Tania Gómez
-
-16:00 - 17:00 (1H)
-
-adn Noticias con Max Espejel
-
-adn Noticias con Max Espejel
-
-17:00 - 17:30 (30 MINS)
-
-Somos Grandes
-
-Somos Grandes
-
-17:30 - 18:00 (30 MINS)
-
-adn Noticias con Max Espejel
-
-adn Noticias con Max Espejel
-
-18:00 - 19:00 (1H)
-
-Extra Noticias
-
-Extra Noticias
-
-19:00 - 20:00 (1H)
-
-Ciudad Desnuda con Tania Gómez
-
-Ciudad Desnuda con Tania Gómez
-
-20:00 - 21:00 (1H)
-
-Es Noticia con Brenda Peña
-
-Es Noticia con Brenda Peña
-
 21:00 - 22:00 (1H)
 
 adn Deportes
@@ -199,14 +91,116 @@ Programa disponible solo por TV
 
 Programa disponible solo por TV
 
+05:00 - 05:30 (30 MINS)
+
+Programa disponible solo por TV
+
+Programa disponible solo por TV
+
+05:30 - 07:00 (1H 30M)
+
+Programa disponible solo por TV
+
+Programa disponible solo por TV
+
+07:00 - 08:00 (1H)
+
+Es Noticia
+
+Es Noticia
+
+08:00 - 09:00 (1H)
+
+Hechos Domingo con Juan Manuel Jiménez
+
+Hechos Domingo con Juan Manuel Jiménez
+
+09:00 - 10:00 (1H)
+
+adn Noticias con Óscar Hernández
+
+adn Noticias con Óscar Hernández
+
+10:00 - 12:00 (2H)
+
+Esta Mañana Contigo con Brenda Peña
+
+Esta Mañana Contigo con Brenda Peña
+
+12:00 - 13:00 (1H)
+
+adn Noticias con Max Espejel
+
+adn Noticias con Max Espejel
+
+13:00 - 14:00 (1H)
+
+Domingo adn con Tania Gómez
+
+Domingo adn con Tania Gómez
+
+14:00 - 15:00 (1H)
+
+Es Tendencia con Max Espejel
+
+Es Tendencia con Max Espejel
+
+15:00 - 16:00 (1H)
+
+El Foco
+
+El Foco
+
+16:00 - 16:30 (30 MINS)
+
+adn de la Historia
+
+adn de la Historia
+
+16:30 - 17:00 (30 MINS)
+
+La Otra Aventura
+
+La Otra Aventura
+
+17:00 - 18:00 (1H)
+
+adn Noticias con Tania Gómez
+
+adn Noticias con Tania Gómez
+
+18:00 - 19:00 (1H)
+
+adn Noticias con Max Espejel
+
+adn Noticias con Max Espejel
+
+19:00 - 20:00 (1H)
+
+Ciudad Desnuda con Tania Gómez
+
+Ciudad Desnuda con Tania Gómez
+
+20:00 - 21:00 (1H)
+
+Es Noticia con Brenda Peña
+
+Es Noticia con Brenda Peña
+
 Sin transmisión disponible
 
 EN VIVO
+21:30 - 23:15 (1H 45M)
+
+Hechos en vivo
+
+Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
+
 23:15 - 05:50 (6H 35M)
 
 Hechos en vivo
 
-Hechos en vivo
+Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
 
 05:50 - 08:00 (2H 10M)
 
@@ -216,9 +210,9 @@ Hechos en vivo
 
 08:00 - 09:00 (1H)
 
-Hechos Sábado
+Hechos Domingo
 
-Hechos Sábado
+Hechos Domingo
 
 09:00 - 15:00 (6H)
 
@@ -232,27 +226,9 @@ Hechos en vivo
 
 Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
 
-21:30 - 23:15 (1H 45M)
-
-Hechos en vivo
-
-Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
-
-23:15 - 05:50 (6H 35M)
-
-Hechos en vivo
-
-Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
-
 Sin transmisión disponible
 
 EN VIVO
-00:00 - 12:00 (12H)
-
-Dramas de Familia
-
-Dramas de Familia
-
 12:00 - 00:00 (12H)
 
 Dramas de Familia
@@ -265,15 +241,15 @@ Dramas de Familia
 
 Dramas de Familia
 
+12:00 - 00:00 (12H)
+
+Dramas de Familia
+
+Dramas de Familia
+
 Sin transmisión disponible
 
 EN VIVO
-00:00 - 12:00 (12H)
-
-Infieles
-
-Infieles
-
 12:00 - 00:00 (12H)
 
 Infieles
@@ -286,9 +262,27 @@ Infieles
 
 Infieles
 
+12:00 - 00:00 (12H)
+
+Infieles
+
+Infieles
+
 Sin transmisión disponible
 
 EN VIVO
+16:00 - 22:30 (6H 30M)
+
+En su punto con Baró
+
+En su punto con Baró
+
+22:30 - 00:00 (1H 30M)
+
+La cocina de María
+
+La cocina de María
+
 00:00 - 06:30 (6H 30M)
 
 En su punto con Baró
@@ -319,26 +313,56 @@ En su punto con Baró
 
 En su punto con Baró
 
-22:30 - 00:00 (1H 30M)
-
-La cocina de María
-
-La cocina de María
-
-00:00 - 06:30 (6H 30M)
-
-En su punto con Baró
-
-En su punto con Baró
-
 Sin transmisión disponible
 
 EN VIVO
+20:45 - 21:45 (1H)
+
+Info 7 Noche Jalisco
+
+Info 7 Noche Jalisco
+
+21:45 - 22:45 (1H)
+
+Info 7 Michoacán
+
+Info 7 Michoacán
+
+22:45 - 23:30 (45 MINS)
+
+Hechos AM Cd. Juárez
+
+Hechos AM Cd. Juárez
+
+23:30 - 00:00 (30 MINS)
+
+Hechos Meridiano Nayarit
+
+Hechos Meridiano Nayarit
+
+00:00 - 00:45 (45 MINS)
+
+Hechos AM Veracruz
+
+Hechos AM Veracruz
+
+00:45 - 01:45 (1H)
+
+adn Noticias en Guerrero
+
+adn Noticias en Guerrero
+
+01:45 - 02:30 (45 MINS)
+
+Hechos AM Baja California
+
+Hechos AM Baja California
+
 02:30 - 03:15 (45 MINS)
 
-Hechos AM Puebla
+Hechos AM Veracruz
 
-Hechos AM Puebla
+Hechos AM Veracruz
 
 03:15 - 04:00 (45 MINS)
 
@@ -346,58 +370,36 @@ Hechos AM Quintana Roo
 
 Hechos AM Quintana Roo
 
-04:00 - 04:30 (30 MINS)
+04:00 - 05:00 (1H)
 
-Hechos Meridiano Nayarit
+adn Noticias en Puebla
 
-Hechos Meridiano Nayarit
+adn Noticias en Puebla
 
-04:30 - 05:00 (30 MINS)
+05:00 - 05:30 (30 MINS)
 
-Hechos Meridiano Guerrero
+Hechos Meridiano Morelos
 
-Hechos Meridiano Guerrero
+Hechos Meridiano Morelos
 
-05:00 - 05:45 (45 MINS)
+Sin información disponible
 
-Hechos AM Jalisco
+A continuación: Hechos Meridiano Puebla
 
-Hechos AM Jalisco
+06:00 - 06:30 (30 MINS)
 
-05:45 - 06:30 (45 MINS)
+Hechos Meridiano Puebla
 
-Hechos Primera Línea Puebla
-
-Hechos Primera Línea Puebla
+Hechos Meridiano Puebla
 
 06:30 - 07:00 (30 MINS)
 
-Hechos Meridiano Bajío
+Hechos Meridiano Sinaloa
 
-Hechos Meridiano Bajío
+Hechos Meridiano Sinaloa
 
 07:00 - 08:00 (1H)
 
 adn Noticias en Guerrero
 
-adn Noticias en Guerrero
-
-08:00 - 08:45 (45 MINS)
-
-Hechos AM Cd. Juárez
-
-Hechos AM Cd. Juárez
-
-08:45 - 09:30 (45 MINS)
-
-Hechos AM Quintana Roo
-
-Hechos AM Quintana Roo
-
-09:30 - 10:00 (30 MINS)
-
-Hechos Meridiano Chiapas
-
-Hechos Meridiano Chiapas
-
-10:00 - 10:3
+adn Noticias e
