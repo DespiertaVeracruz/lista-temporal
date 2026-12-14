@@ -19,8 +19,7 @@ Series
 Short Dramas.
 Shorts
 Volver
-
-Más información →
+EN VIVO
 Señales
 
 EN VIVO
@@ -28,9 +27,9 @@ EN VIVO
 
 SELECCIONADO
 
-Es Tendencia con Max Espejel
+Noticias Para Despertar con Nina Andrade
 
-Hechos en vivo
+Hechos Contigo
 
 Azteca Noticias
 
@@ -38,35 +37,35 @@ Dramas de Familia
 
 Infieles
 
-La cocina de María
+En su punto con Baró
 
 Puro Antojo
 
-Hechos Meridiano Colima
+Hechos Meridiano Torreón
 
 RegionalNews México
 
 Migajeros
 
-En la piel de…
+Una región con magia
 
 Mundo Sorprendente TV
 
 Historias de Vida
 
-Al Extremo
+A Quien Corresponda
 
 Azteca Internacional
 
-El Asado
+Rumbo a la meta
 
 Nitro by TV Azteca Deportes
 
-Es Tendencia con Max Espejel
+Noticias Para Despertar con Nina Andrade
 EN VIVO
 adn Noticias
-14:00 - 15:00
+05:00 - 06:00
 1H
 Políticas de privacidad
 © 2026
-v1.0.1183
+v1.0.1184
