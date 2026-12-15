@@ -28,15 +28,21 @@ en vivo
 
 AHORA
 
-05:30
+03:00
 
-06:00
+03:30
 
-06:30
+04:00
 
-07:00
+04:30
 
 EN VIVO
+01:00 - 05:00 (4H)
+
+Programa disponible solo por TV
+
+Programa disponible solo por TV
+
 05:00 - 06:00 (1H)
 
 Noticias Para Despertar con Nina Andrade
@@ -159,21 +165,27 @@ Todo Personal
 
 23:30 - 00:00 (30 MINS)
 
-Noticias República MX con Roberto Ruíz (Repetición)
+Gabinete de sombra
 
-Noticias República MX con Roberto Ruíz (Repetición)
+Gabinete de sombra
 
-00:00 - 00:30 (30 MINS)
+00:00 - 00:15 (15 MINS)
 
-Primer Círculo
+La Entrevista con Sarmiento
 
-Primer Círculo
+La Entrevista con Sarmiento
+
+00:15 - 00:30 (15 MINS)
+
+Nombres, Nombres y Nombres
+
+Nombres, Nombres y Nombres
 
 00:30 - 01:00 (30 MINS)
 
-Programa disponible solo por TV
+México Bravo
 
-Programa disponible solo por TV
+México Bravo
 
 01:00 - 05:00 (4H)
 
@@ -184,6 +196,12 @@ Programa disponible solo por TV
 Sin transmisión disponible
 
 EN VIVO
+23:15 - 05:50 (6H 35M)
+
+Hechos en vivo
+
+Hechos en vivo
+
 05:50 - 07:00 (1H 10M)
 
 Hechos Contigo
@@ -328,48 +346,34 @@ En su punto con Baró
 Sin transmisión disponible
 
 EN VIVO
-05:30 - 06:00 (30 MINS)
-
-Hechos Meridiano Torreón
-
-Hechos Meridiano Torreón
-
-06:00 - 07:00 (1H)
-
-adn Noticias Bajío
-
-adn Noticias Bajío
-
-07:00 - 08:00 (1H)
-
-Info 7 Noche Michoacán
-
-Info 7 Noche Michoacán
-
-08:00 - 09:00 (1H)
-
-adn Noticias Península
-
-adn Noticias Península
-
-09:00 - 09:45 (45 MINS)
-
-Primera Línea León
-
-Primera Línea León
-
-09:45 - 10:30 (45 MINS)
+02:45 - 03:30 (45 MINS)
 
 Hechos AM León
 
 Hechos AM León
 
-10:30 - 11:15 (45 MINS)
+03:30 - 04:15 (45 MINS)
 
 Hechos AM Veracruz
 
 Hechos AM Veracruz
 
-11:15 - 12:00 (45 MINS)
+04:15 - 05:00 (45 MINS)
 
-Prim
+Primera Línea Jalisco
+
+Primera Línea Jalisco
+
+05:00 - 05:45 (45 MINS)
+
+Hechos AM Jalisco
+
+Hechos AM Jalisco
+
+05:45 - 06:30 (45 MINS)
+
+Hechos Primera Línea Puebla
+
+Hechos Primera Línea Puebla
+
+06:30

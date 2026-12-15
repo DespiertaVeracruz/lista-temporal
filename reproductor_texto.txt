@@ -19,7 +19,7 @@ Series
 Short Dramas.
 Shorts
 Volver
-EN VIVO
+
 Señales
 
 EN VIVO
@@ -27,9 +27,9 @@ EN VIVO
 
 SELECCIONADO
 
-Noticias Para Despertar con Nina Andrade
+Programa disponible solo por TV
 
-Hechos Contigo
+Hechos en vivo
 
 Azteca Noticias
 
@@ -41,31 +41,31 @@ En su punto con Baró
 
 Puro Antojo
 
-Hechos Meridiano Torreón
+Hechos AM León
 
 RegionalNews México
 
 Migajeros
 
-Una región con magia
+En la piel de…
 
 Mundo Sorprendente TV
 
 Historias de Vida
 
-A Quien Corresponda
+Rutas de la Vida
 
 Azteca Internacional
 
-Rumbo a la meta
+Yoga y tú
 
 Nitro by TV Azteca Deportes
 
-Noticias Para Despertar con Nina Andrade
+Programa disponible solo por TV
 EN VIVO
 adn Noticias
-05:00 - 06:00
-1H
+01:00 - 05:00
+4H
 Políticas de privacidad
 © 2026
 v1.0.1184
