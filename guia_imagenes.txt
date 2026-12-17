@@ -10,4 +10,5 @@ Mundo Sorprendente TV | https://platform-static.cdn.mdstrm.com/player/logo/s-liv
 Historias de Vida | https://platform-static.cdn.mdstrm.com/player/logo/s-live-6a5edb21023aba100ce35791.png | BUTTON sc-bGaWHc ksItCi | 
 Azteca Internacional | https://platform-static.cdn.mdstrm.com/player/logo/s-live-65a1d2fd7e7f14355550d570.png | BUTTON sc-bGaWHc ksItCi | 
 Nitro by TV Azteca Deportes | https://platform-static.cdn.mdstrm.com/player/logo/s-live-6994be4d5caab0723aaab37c.png | BUTTON sc-bGaWHc ksItCi | 
+Digital Test | https://ott-assets.mdstrm.com/next/assets/images/defaults/logo.png | BUTTON sc-bGaWHc ksItCi | 
 TV Azteca En Vivo | https://ott-assets.mdstrm.com/5fea09a071a9945deebf5f7c/67af5e196ef340ea61b7e760/assets/Appvivo_Logo_Footer_2025_Horizontal_2.png | DIV sc-dvQbkV TViuX Image image  | 
