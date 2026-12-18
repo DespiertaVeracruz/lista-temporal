@@ -29,51 +29,15 @@ en vivo
 
 AHORA
 
-15:30
+21:00
 
-16:00
+21:30
 
-16:30
+22:00
 
-17:00
+22:30
 
 EN VIVO
-15:00 - 16:00 (1H)
-
-Es Tendencia Con José Luis Mora
-
-Es Tendencia Con José Luis Mora
-
-16:00 - 17:00 (1H)
-
-adn Noticias con Alejandro Brofft y Claudia Echeverry
-
-adn Noticias con Alejandro Brofft y Claudia Echeverry
-
-17:00 - 18:00 (1H)
-
-adn Noticias con Otoniel Martínez
-
-adn Noticias con Otoniel Martínez
-
-18:00 - 19:00 (1H)
-
-adn Noticias con Tania Gómez
-
-adn Noticias con Tania Gómez
-
-19:00 - 20:00 (1H)
-
-Ciudad Desnuda Con Yunué Cuevas y Silvana Rebolledo
-
-Ciudad Desnuda Con Yunué Cuevas y Silvana Rebolledo
-
-20:00 - 21:00 (1H)
-
-Noticias en Red con Juan Manuel Jiménez
-
-Noticias en Red con Juan Manuel Jiménez
-
 21:00 - 22:00 (1H)
 
 Es Noticia con Lucy Bravo
@@ -182,6 +146,42 @@ Tren del Meme con Valentina Rodríguez y Hernán Hochtrasser
 
 Tren del Meme con Valentina Rodríguez y Hernán Hochtrasser
 
+15:00 - 16:00 (1H)
+
+Es Tendencia Con José Luis Mora
+
+Es Tendencia Con José Luis Mora
+
+16:00 - 17:00 (1H)
+
+adn Noticias con Alejandro Brofft y Claudia Echeverry
+
+adn Noticias con Alejandro Brofft y Claudia Echeverry
+
+17:00 - 18:00 (1H)
+
+adn Noticias con Otoniel Martínez
+
+adn Noticias con Otoniel Martínez
+
+18:00 - 19:00 (1H)
+
+adn Noticias con Tania Gómez
+
+adn Noticias con Tania Gómez
+
+19:00 - 20:00 (1H)
+
+Ciudad Desnuda Con Yunué Cuevas y Silvana Rebolledo
+
+Ciudad Desnuda Con Yunué Cuevas y Silvana Rebolledo
+
+20:00 - 21:00 (1H)
+
+Noticias en Red con Juan Manuel Jiménez
+
+Noticias en Red con Juan Manuel Jiménez
+
 Sin transmisión disponible
 
 EN VIVO
@@ -239,6 +239,12 @@ Hechos Meridiano
 
 Hechos Meridiano
 
+15:00 - 21:30 (6H 30M)
+
+Hechos en vivo
+
+Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
+
 Sin transmisión disponible
 
 EN VIVO
@@ -284,12 +290,6 @@ Infieles
 Sin transmisión disponible
 
 EN VIVO
-14:30 - 16:00 (1H 30M)
-
-La cocina de María
-
-La cocina de María
-
 16:00 - 22:30 (6H 30M)
 
 En su punto con Baró
@@ -326,47 +326,39 @@ La cocina de María
 
 La cocina de María
 
+16:00 - 22:30 (6H 30M)
+
+En su punto con Baró
+
+En su punto con Baró
+
 Sin transmisión disponible
 
 EN VIVO
-15:00 - 15:45 (45 MINS)
+21:00 - 21:30 (30 MINS)
 
-Hechos AM Baja California
+Hechos Meridiano Querétaro
 
-Hechos AM Baja California
+Hechos Meridiano Querétaro
 
-15:45 - 16:30 (45 MINS)
+21:30 - 22:00 (30 MINS)
 
-Primera Línea León
+Hechos Meridiano Oaxaca
 
-Primera Línea León
+Hechos Meridiano Oaxaca
 
-16:30 - 17:00 (30 MINS)
+22:00 - 23:00 (1H)
 
-Hechos Meridiano Edomex
+adn Noticias en Morelos
 
-Hechos Meridiano Edomex
+adn Noticias en Morelos
 
-17:00 - 17:30 (30 MINS)
+23:00 - 00:00 (1H)
 
-Hechos Meridiano Bajío
+adn Noticias en Guerrero
 
-Hechos Meridiano Bajío
+adn Noticias en Guerrero
 
-17:30 - 18:00 (30 MINS)
+00:00 - 01:00 (1H)
 
-Hechos Meridiano Michoacán
-
-Hechos Meridiano Michoacán
-
-18:00 - 18:30 (30 MINS)
-
-Hechos Meridiano Zacatecas
-
-Hechos Meridiano Zacatecas
-
-18:30 - 19:00 (30 MINS)
-
-Hechos Meridiano Aguascalientes
-
-Hechos M
+adn Noticias
