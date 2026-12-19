@@ -29,51 +29,15 @@ en vivo
 
 AHORA
 
-05:00
+10:00
 
-05:30
+10:30
 
-06:00
+11:00
 
-06:30
+11:30
 
 EN VIVO
-05:00 - 05:30 (30 MINS)
-
-Programa disponible solo por TV
-
-Programa disponible solo por TV
-
-05:30 - 07:00 (1H 30M)
-
-Programa disponible solo por TV
-
-Programa disponible solo por TV
-
-07:00 - 07:30 (30 MINS)
-
-Noticias República MX (Repetición)
-
-Noticias República MX (Repetición)
-
-07:30 - 08:00 (30 MINS)
-
-Mesa República MX (Repetición)
-
-Mesa República MX (Repetición)
-
-08:00 - 09:00 (1H)
-
-Hechos Sábado
-
-Hechos Sábado
-
-09:00 - 10:00 (1H)
-
-adn Noticias con Óscar Hernández
-
-adn Noticias con Óscar Hernández
-
 10:00 - 12:00 (2H)
 
 Esta Mañana Contigo con Brenda Peña
@@ -194,27 +158,39 @@ Programa disponible solo por TV
 
 Programa disponible solo por TV
 
-Sin transmisión disponible
+05:00 - 05:30 (30 MINS)
 
-EN VIVO
-23:15 - 05:50 (6H 35M)
+Programa disponible solo por TV
 
-Hechos en vivo
+Programa disponible solo por TV
 
-Hechos en vivo
+05:30 - 07:00 (1H 30M)
 
-05:50 - 08:00 (2H 10M)
+Programa disponible solo por TV
 
-Hechos en vivo
+Programa disponible solo por TV
 
-Hechos en vivo
+07:00 - 08:00 (1H)
+
+Es Noticia
+
+Es Noticia
 
 08:00 - 09:00 (1H)
 
-Hechos Sábado
+Hechos Domingo con Juan Manuel Jiménez
 
-Hechos Sábado
+Hechos Domingo con Juan Manuel Jiménez
 
+09:00 - 10:00 (1H)
+
+adn Noticias con Óscar Hernández
+
+adn Noticias con Óscar Hernández
+
+Sin transmisión disponible
+
+EN VIVO
 09:00 - 15:00 (6H)
 
 Hechos en vivo
@@ -239,6 +215,24 @@ Hechos en vivo
 
 Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
 
+05:50 - 08:00 (2H 10M)
+
+Hechos en vivo
+
+Hechos en vivo
+
+08:00 - 09:00 (1H)
+
+Hechos Domingo
+
+Hechos Domingo
+
+09:00 - 15:00 (6H)
+
+Hechos en vivo
+
+Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
+
 Sin transmisión disponible
 
 EN VIVO
@@ -284,18 +278,6 @@ Infieles
 Sin transmisión disponible
 
 EN VIVO
-00:00 - 06:30 (6H 30M)
-
-En su punto con Baró
-
-En su punto con Baró
-
-06:30 - 08:00 (1H 30M)
-
-La cocina de María
-
-La cocina de María
-
 08:00 - 14:30 (6H 30M)
 
 En su punto con Baró
@@ -326,51 +308,21 @@ En su punto con Baró
 
 En su punto con Baró
 
+06:30 - 08:00 (1H 30M)
+
+La cocina de María
+
+La cocina de María
+
+08:00 - 14:30 (6H 30M)
+
+En su punto con Baró
+
+En su punto con Baró
+
 Sin transmisión disponible
 
 EN VIVO
-05:00 - 05:45 (45 MINS)
-
-Hechos AM Jalisco
-
-Hechos AM Jalisco
-
-05:45 - 06:30 (45 MINS)
-
-Hechos Primera Línea Puebla
-
-Hechos Primera Línea Puebla
-
-06:30 - 07:00 (30 MINS)
-
-Hechos Meridiano Bajío
-
-Hechos Meridiano Bajío
-
-07:00 - 08:00 (1H)
-
-adn Noticias en Guerrero
-
-adn Noticias en Guerrero
-
-08:00 - 08:45 (45 MINS)
-
-Hechos AM Cd. Juárez
-
-Hechos AM Cd. Juárez
-
-08:45 - 09:30 (45 MINS)
-
-Hechos AM Quintana Roo
-
-Hechos AM Quintana Roo
-
-09:30 - 10:00 (30 MINS)
-
-Hechos Meridiano Chiapas
-
-Hechos Meridiano Chiapas
-
 10:00 - 10:30 (30 MINS)
 
 Hechos Meridiano Nayarit
@@ -399,4 +351,44 @@ Hechos Meridiano Chihuahua
 
 Hechos Meridiano Puebla
 
-Hechos Meridi
+Hechos Meridiano Puebla
+
+12:30 - 13:00 (30 MINS)
+
+Hechos Meridiano Sinaloa
+
+Hechos Meridiano Sinaloa
+
+13:00 - 13:30 (30 MINS)
+
+Hechos Meridiano Campeche
+
+Hechos Meridiano Campeche
+
+13:30 - 14:00 (30 MINS)
+
+Hechos Meridiano Chiapas
+
+Hechos Meridiano Chiapas
+
+14:00 - 15:00 (1H)
+
+adn Noticias en Jalisco
+
+adn Noticias en Jalisco
+
+15:00 - 16:00 (1H)
+
+adn Noticias en Morelos
+
+adn Noticias en Morelos
+
+16:00 - 17:00 (1H)
+
+adn Noticias en Puebla
+
+adn Noticias en Puebla
+
+17:00 - 18:00 (1H)
+
+a
