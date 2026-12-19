@@ -24,11 +24,11 @@ Volver
 Señales
 
 EN VIVO
-12
+11
 
 SELECCIONADO
 
-Es Tendencia Con José Luis Mora
+Es Noticia con Lucy Bravo
 
 Hechos en vivo
 
@@ -38,11 +38,11 @@ Dramas de Familia
 
 Infieles
 
-La cocina de María
+En su punto con Baró
 
 Puro Antojo
 
-Hechos AM Baja California
+Hechos Meridiano Querétaro
 
 RegionalNews México
 
@@ -54,23 +54,19 @@ Mundo Sorprendente TV
 
 Historias de Vida
 
-Al Extremo
+Mujeres Rompiendo el Silencio
 
 Azteca Internacional
-
-Espía por error
-
-Digital Test
 
 Yoga y tú
 
 Nitro by TV Azteca Deportes
 
-Es Tendencia Con José Luis Mora
+Es Noticia con Lucy Bravo
 EN VIVO
 adn Noticias
-15:00 - 16:00
+21:00 - 22:00
 1H
 Políticas de privacidad
 © 2026
-v1.0.1188
+v1.0.1190
