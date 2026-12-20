@@ -29,63 +29,15 @@ en vivo
 
 AHORA
 
-14:30
+21:00
 
-15:00
+21:30
 
-15:30
+22:00
 
-16:00
+22:30
 
 EN VIVO
-14:00 - 15:00 (1H)
-
-Es Tendencia con Max Espejel
-
-Es Tendencia con Max Espejel
-
-15:00 - 16:00 (1H)
-
-adn Noticias con Tania Gómez
-
-adn Noticias con Tania Gómez
-
-16:00 - 17:00 (1H)
-
-adn Noticias con Max Espejel
-
-adn Noticias con Max Espejel
-
-17:00 - 17:30 (30 MINS)
-
-Somos Grandes
-
-Somos Grandes
-
-17:30 - 18:00 (30 MINS)
-
-adn Noticias con Max Espejel
-
-adn Noticias con Max Espejel
-
-18:00 - 19:00 (1H)
-
-Extra Noticias
-
-Extra Noticias
-
-19:00 - 20:00 (1H)
-
-Ciudad Desnuda con Tania Gómez
-
-Ciudad Desnuda con Tania Gómez
-
-20:00 - 21:00 (1H)
-
-Es Noticia con Brenda Peña
-
-Es Noticia con Brenda Peña
-
 21:00 - 22:00 (1H)
 
 adn Deportes
@@ -188,15 +140,57 @@ Domingo adn con Tania Gómez
 
 Domingo adn con Tania Gómez
 
+14:00 - 15:00 (1H)
+
+Es Tendencia con Max Espejel
+
+Es Tendencia con Max Espejel
+
+15:00 - 16:00 (1H)
+
+El Foco
+
+El Foco
+
+16:00 - 16:30 (30 MINS)
+
+adn de la Historia
+
+adn de la Historia
+
+16:30 - 17:00 (30 MINS)
+
+La Otra Aventura
+
+La Otra Aventura
+
+17:00 - 18:00 (1H)
+
+adn Noticias con Tania Gómez
+
+adn Noticias con Tania Gómez
+
+18:00 - 19:00 (1H)
+
+adn Noticias con Max Espejel
+
+adn Noticias con Max Espejel
+
+19:00 - 20:00 (1H)
+
+Ciudad Desnuda con Tania Gómez
+
+Ciudad Desnuda con Tania Gómez
+
+20:00 - 21:00 (1H)
+
+Es Noticia con Brenda Peña
+
+Es Noticia con Brenda Peña
+
 Sin transmisión disponible
 
 EN VIVO
-09:00 - 15:00 (6H)
-
-Hechos en vivo
-
-Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
-
 15:00 - 21:30 (6H 30M)
 
 Hechos en vivo
@@ -233,6 +227,12 @@ Hechos en vivo
 
 Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
 
+15:00 - 21:30 (6H 30M)
+
+Hechos en vivo
+
+Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
+
 Sin transmisión disponible
 
 EN VIVO
@@ -278,12 +278,6 @@ Infieles
 Sin transmisión disponible
 
 EN VIVO
-14:30 - 16:00 (1H 30M)
-
-La cocina de María
-
-La cocina de María
-
 16:00 - 22:30 (6H 30M)
 
 En su punto con Baró
@@ -314,51 +308,21 @@ En su punto con Baró
 
 En su punto con Baró
 
+14:30 - 16:00 (1H 30M)
+
+La cocina de María
+
+La cocina de María
+
+16:00 - 22:30 (6H 30M)
+
+En su punto con Baró
+
+En su punto con Baró
+
 Sin transmisión disponible
 
 EN VIVO
-14:00 - 15:00 (1H)
-
-adn Noticias en Jalisco
-
-adn Noticias en Jalisco
-
-15:00 - 16:00 (1H)
-
-adn Noticias en Morelos
-
-adn Noticias en Morelos
-
-16:00 - 17:00 (1H)
-
-adn Noticias en Puebla
-
-adn Noticias en Puebla
-
-17:00 - 18:00 (1H)
-
-adn Noticias en Querétaro
-
-adn Noticias en Querétaro
-
-18:00 - 19:00 (1H)
-
-adn Noticias en San Luis Potosí
-
-adn Noticias en San Luis Potosí
-
-19:00 - 20:00 (1H)
-
-Info 7 Hidalgo
-
-Info 7 Hidalgo
-
-20:00 - 20:45 (45 MINS)
-
-Hechos AM Jalisco
-
-Hechos AM Jalisco
-
 20:45 - 21:45 (1H)
 
 Info 7 Noche Jalisco
@@ -395,4 +359,38 @@ adn Noticias en Guerrero
 
 adn Noticias en Guerrero
 
-01:45 -
+01:45 - 02:30 (45 MINS)
+
+Hechos AM Baja California
+
+Hechos AM Baja California
+
+02:30 - 03:15 (45 MINS)
+
+Hechos AM Veracruz
+
+Hechos AM Veracruz
+
+03:15 - 04:00 (45 MINS)
+
+Hechos AM Quintana Roo
+
+Hechos AM Quintana Roo
+
+04:00 - 05:00 (1H)
+
+adn Noticias en Puebla
+
+adn Noticias en Puebla
+
+05:00 - 05:30 (30 MINS)
+
+Hechos Meridiano Morelos
+
+Hechos Meridiano Morelos
+
+Sin información disponible
+
+A continuación: Hechos Meridiano Puebla
+
+06:00 - 06:30 (
