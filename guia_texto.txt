@@ -29,69 +29,15 @@ en vivo
 
 AHORA
 
-21:00
+07:30
 
-21:30
+08:00
 
-22:00
+08:30
 
-22:30
+09:00
 
 EN VIVO
-21:00 - 22:00 (1H)
-
-Sala de Guerra
-
-Sala de Guerra
-
-22:00 - 22:30 (30 MINS)
-
-Marcaje Personal
-
-Marcaje Personal
-
-22:30 - 23:30 (1H)
-
-Es Noticia con Brenda Peña
-
-Es Noticia con Brenda Peña
-
-23:30 - 00:00 (30 MINS)
-
-Marcaje Personal
-
-Marcaje Personal
-
-00:00 - 00:30 (30 MINS)
-
-Desde Las Cámaras
-
-Desde Las Cámaras
-
-00:30 - 01:00 (30 MINS)
-
-Programa disponible solo por TV
-
-Programa disponible solo por TV
-
-01:00 - 05:00 (4H)
-
-Programa disponible solo por TV
-
-Programa disponible solo por TV
-
-05:00 - 06:00 (1H)
-
-Noticias Para Despertar con Nina Andrade
-
-Noticias Para Despertar con Nina Andrade
-
-06:00 - 07:00 (1H)
-
-Noticias En Tiempo Real Con Sarahí Uribe y Viridiana Hernández
-
-Noticias En Tiempo Real Con Sarahí Uribe y Viridiana Hernández
-
 07:00 - 08:00 (1H)
 
 Así Amanece con Leonardo Curzio
@@ -176,33 +122,69 @@ Noticias en Red con Juan Manuel Jiménez
 
 Noticias en Red con Juan Manuel Jiménez
 
+21:00 - 22:00 (1H)
+
+Es Noticia con Lucy Bravo
+
+Es Noticia con Lucy Bravo
+
+22:00 - 22:30 (30 MINS)
+
+Noticias República MX con Roberto Ruíz
+
+Noticias República MX con Roberto Ruíz
+
+22:30 - 23:00 (30 MINS)
+
+Mesa República Mx (Repetición)
+
+Mesa República Mx (Repetición)
+
+23:00 - 23:30 (30 MINS)
+
+Todo Personal
+
+Todo Personal
+
+23:30 - 00:00 (30 MINS)
+
+Noticias República MX con Roberto Ruíz (Repetición)
+
+Noticias República MX con Roberto Ruíz (Repetición)
+
+00:00 - 00:30 (30 MINS)
+
+Primer Círculo
+
+Primer Círculo
+
+00:30 - 01:00 (30 MINS)
+
+Programa disponible solo por TV
+
+Programa disponible solo por TV
+
+01:00 - 05:00 (4H)
+
+Programa disponible solo por TV
+
+Programa disponible solo por TV
+
+05:00 - 06:00 (1H)
+
+Noticias Para Despertar con Nina Andrade
+
+Noticias Para Despertar con Nina Andrade
+
+06:00 - 07:00 (1H)
+
+Noticias En Tiempo Real Con Sarahí Uribe y Viridiana Hernández
+
+Noticias En Tiempo Real Con Sarahí Uribe y Viridiana Hernández
+
 Sin transmisión disponible
 
 EN VIVO
-15:00 - 21:30 (6H 30M)
-
-Hechos en vivo
-
-Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
-
-21:30 - 23:15 (1H 45M)
-
-Hechos en vivo
-
-Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
-
-23:15 - 05:50 (6H 35M)
-
-Hechos en vivo
-
-Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
-
-05:50 - 07:00 (1H 10M)
-
-Hechos Contigo
-
-Hechos Contigo
-
 07:00 - 08:00 (1H)
 
 Hechos AM
@@ -233,15 +215,33 @@ Hechos en vivo
 
 Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
 
+21:30 - 22:30 (1H)
+
++Hechos
+
++Hechos trae para ti la mejor información.
+
+22:30 - 23:15 (45 MINS)
+
+Hechos con Javier Alatorre
+
+Hechos con Javier Alatorre
+
+23:15 - 05:50 (6H 35M)
+
+Hechos en vivo
+
+Hechos en vivo
+
+05:50 - 07:00 (1H 10M)
+
+Hechos Contigo
+
+Hechos Contigo
+
 Sin transmisión disponible
 
 EN VIVO
-12:00 - 00:00 (12H)
-
-Dramas de Familia
-
-Dramas de Familia
-
 00:00 - 12:00 (12H)
 
 Dramas de Familia
@@ -254,15 +254,15 @@ Dramas de Familia
 
 Dramas de Familia
 
+00:00 - 12:00 (12H)
+
+Dramas de Familia
+
+Dramas de Familia
+
 Sin transmisión disponible
 
 EN VIVO
-12:00 - 00:00 (12H)
-
-Infieles
-
-Infieles
-
 00:00 - 12:00 (12H)
 
 Infieles
@@ -275,27 +275,15 @@ Infieles
 
 Infieles
 
+00:00 - 12:00 (12H)
+
+Infieles
+
+Infieles
+
 Sin transmisión disponible
 
 EN VIVO
-16:00 - 22:30 (6H 30M)
-
-En su punto con Baró
-
-En su punto con Baró
-
-22:30 - 00:00 (1H 30M)
-
-La cocina de María
-
-La cocina de María
-
-00:00 - 06:30 (6H 30M)
-
-En su punto con Baró
-
-En su punto con Baró
-
 06:30 - 08:00 (1H 30M)
 
 La cocina de María
@@ -320,35 +308,68 @@ En su punto con Baró
 
 En su punto con Baró
 
+22:30 - 00:00 (1H 30M)
+
+La cocina de María
+
+La cocina de María
+
+00:00 - 06:30 (6H 30M)
+
+En su punto con Baró
+
+En su punto con Baró
+
+06:30 - 08:00 (1H 30M)
+
+La cocina de María
+
+La cocina de María
+
 Sin transmisión disponible
 
 EN VIVO
-20:45 - 21:45 (1H)
+07:00 - 08:00 (1H)
 
-Info 7 Noche Jalisco
+Info 7 Noche Michoacán
 
-Info 7 Noche Jalisco
+Info 7 Noche Michoacán
 
-21:45 - 22:45 (1H)
+08:00 - 09:00 (1H)
 
-Info 7 Michoacán
+adn Noticias Península
 
-Info 7 Michoacán
+adn Noticias Península
 
-22:45 - 23:15 (30 MINS)
+09:00 - 09:45 (45 MINS)
 
-Hechos Meridiano Nayarit
+Primera Línea León
 
-Hechos Meridiano Nayarit
+Primera Línea León
 
-23:15 - 00:00 (45 MINS)
+09:45 - 10:30 (45 MINS)
 
-Primera Línea Cd. Juárez
+Hechos AM León
 
-Primera Línea Cd. Juárez
+Hechos AM León
 
-00:00 - 01:00 (1H)
+10:30 - 11:15 (45 MINS)
 
-adn Noticias en Bajío
+Hechos AM Veracruz
 
-adn Noticia
+Hechos AM Veracruz
+
+11:15 - 12:00 (45 MINS)
+
+Primera Línea Jalisco
+
+Primera Línea Jalisco
+
+12:00 - 12:45 (45 MINS)
+
+Hechos AM Jalisco
+
+Hechos AM Jalisco
+
+12:45 - 13:30 (45 MINS)
+
