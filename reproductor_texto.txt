@@ -28,7 +28,7 @@ EN VIVO
 
 SELECCIONADO
 
-Es Tendencia con Max Espejel
+Sala de Guerra
 
 Hechos en vivo
 
@@ -38,11 +38,11 @@ Dramas de Familia
 
 Infieles
 
-La cocina de María
+En su punto con Baró
 
 Puro Antojo
 
-Hechos Meridiano Colima
+Info 7 Noche Jalisco
 
 RegionalNews México
 
@@ -54,19 +54,19 @@ Mundo Sorprendente TV
 
 Historias de Vida
 
-Al Extremo
+Lo Que La Gente Cuenta
 
 Azteca Internacional
 
-El Asado
+Yoga y tú
 
 Nitro by TV Azteca Deportes
 
-Es Tendencia con Max Espejel
+Sala de Guerra
 EN VIVO
 adn Noticias
-14:00 - 15:00
+21:00 - 22:00
 1H
 Políticas de privacidad
 © 2026
-v1.0.1192
+v1.0.1194

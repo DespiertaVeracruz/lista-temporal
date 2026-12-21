@@ -29,63 +29,15 @@ en vivo
 
 AHORA
 
-14:30
+21:00
 
-15:00
+21:30
 
-15:30
+22:00
 
-16:00
+22:30
 
 EN VIVO
-14:00 - 15:00 (1H)
-
-Es Tendencia con Max Espejel
-
-Es Tendencia con Max Espejel
-
-15:00 - 16:00 (1H)
-
-El Foco
-
-El Foco
-
-16:00 - 16:30 (30 MINS)
-
-adn de la Historia
-
-adn de la Historia
-
-16:30 - 17:00 (30 MINS)
-
-La Otra Aventura
-
-La Otra Aventura
-
-17:00 - 18:00 (1H)
-
-adn Noticias con Tania Gómez
-
-adn Noticias con Tania Gómez
-
-18:00 - 19:00 (1H)
-
-adn Noticias con Max Espejel
-
-adn Noticias con Max Espejel
-
-19:00 - 20:00 (1H)
-
-Ciudad Desnuda con Tania Gómez
-
-Ciudad Desnuda con Tania Gómez
-
-20:00 - 21:00 (1H)
-
-Es Noticia con Brenda Peña
-
-Es Noticia con Brenda Peña
-
 21:00 - 22:00 (1H)
 
 Sala de Guerra
@@ -182,15 +134,51 @@ Noticias en Tiempo Real con Uriel Estrada y Romina Ramos
 
 Noticias en Tiempo Real con Uriel Estrada y Romina Ramos
 
+14:00 - 15:00 (1H)
+
+Tren del Meme con Valentina Rodríguez y Hernán Hochtrasser
+
+Tren del Meme con Valentina Rodríguez y Hernán Hochtrasser
+
+15:00 - 16:00 (1H)
+
+Es Tendencia Con José Luis Mora
+
+Es Tendencia Con José Luis Mora
+
+16:00 - 17:00 (1H)
+
+adn Noticias con Alejandro Brofft y Claudia Echeverry
+
+adn Noticias con Alejandro Brofft y Claudia Echeverry
+
+17:00 - 18:00 (1H)
+
+adn Noticias con Otoniel Martínez
+
+adn Noticias con Otoniel Martínez
+
+18:00 - 19:00 (1H)
+
+adn Noticias con Brenda Peña
+
+adn Noticias con Brenda Peña
+
+19:00 - 20:00 (1H)
+
+Ciudad Desnuda Con Yunué Cuevas y Silvana Rebolledo
+
+Ciudad Desnuda Con Yunué Cuevas y Silvana Rebolledo
+
+20:00 - 21:00 (1H)
+
+Noticias en Red con Juan Manuel Jiménez
+
+Noticias en Red con Juan Manuel Jiménez
+
 Sin transmisión disponible
 
 EN VIVO
-09:00 - 15:00 (6H)
-
-Hechos en vivo
-
-Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
-
 15:00 - 21:30 (6H 30M)
 
 Hechos en vivo
@@ -233,6 +221,18 @@ Hechos en vivo
 
 Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
 
+14:00 - 15:00 (1H)
+
+Hechos Meridiano
+
+Hechos Meridiano
+
+15:00 - 21:30 (6H 30M)
+
+Hechos en vivo
+
+Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
+
 Sin transmisión disponible
 
 EN VIVO
@@ -278,12 +278,6 @@ Infieles
 Sin transmisión disponible
 
 EN VIVO
-14:30 - 16:00 (1H 30M)
-
-La cocina de María
-
-La cocina de María
-
 16:00 - 22:30 (6H 30M)
 
 En su punto con Baró
@@ -314,51 +308,21 @@ En su punto con Baró
 
 En su punto con Baró
 
+14:30 - 16:00 (1H 30M)
+
+La cocina de María
+
+La cocina de María
+
+16:00 - 22:30 (6H 30M)
+
+En su punto con Baró
+
+En su punto con Baró
+
 Sin transmisión disponible
 
 EN VIVO
-14:30 - 15:00 (30 MINS)
-
-Hechos Meridiano Colima
-
-Hechos Meridiano Colima
-
-15:00 - 16:00 (1H)
-
-adn Noticias en Baja California
-
-adn Noticias en Baja California
-
-16:00 - 17:00 (1H)
-
-adn Noticias en Sinaloa
-
-adn Noticias en Sinaloa
-
-17:00 - 18:00 (1H)
-
-adn Noticias en Querétaro
-
-adn Noticias en Querétaro
-
-18:00 - 19:00 (1H)
-
-adn Noticias Península
-
-adn Noticias Península
-
-19:00 - 20:00 (1H)
-
-Info 7 Hidalgo
-
-Info 7 Hidalgo
-
-20:00 - 20:45 (45 MINS)
-
-Hechos AM Jalisco
-
-Hechos AM Jalisco
-
 20:45 - 21:45 (1H)
 
 Info 7 Noche Jalisco
@@ -373,4 +337,18 @@ Info 7 Michoacán
 
 22:45 - 23:15 (30 MINS)
 
-Hechos Meridi
+Hechos Meridiano Nayarit
+
+Hechos Meridiano Nayarit
+
+23:15 - 00:00 (45 MINS)
+
+Primera Línea Cd. Juárez
+
+Primera Línea Cd. Juárez
+
+00:00 - 01:00 (1H)
+
+adn Noticias en Bajío
+
+adn Noticia
