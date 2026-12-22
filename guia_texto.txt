@@ -29,63 +29,15 @@ en vivo
 
 AHORA
 
-17:30
+23:30
 
-18:00
+00:00
 
-18:30
+00:30
 
-19:00
+01:00
 
 EN VIVO
-17:00 - 18:00 (1H)
-
-adn Noticias con Otoniel Martínez
-
-adn Noticias con Otoniel Martínez
-
-18:00 - 19:00 (1H)
-
-adn Noticias con Brenda Peña
-
-adn Noticias con Brenda Peña
-
-19:00 - 20:00 (1H)
-
-Ciudad Desnuda Con Yunué Cuevas y Silvana Rebolledo
-
-Ciudad Desnuda Con Yunué Cuevas y Silvana Rebolledo
-
-20:00 - 21:00 (1H)
-
-Noticias en Red con Juan Manuel Jiménez
-
-Noticias en Red con Juan Manuel Jiménez
-
-21:00 - 22:00 (1H)
-
-Es Noticia con Lucy Bravo
-
-Es Noticia con Lucy Bravo
-
-22:00 - 22:30 (30 MINS)
-
-Noticias República MX con Roberto Ruíz
-
-Noticias República MX con Roberto Ruíz
-
-22:30 - 23:00 (30 MINS)
-
-Mesa República Mx (Repetición)
-
-Mesa República Mx (Repetición)
-
-23:00 - 23:30 (30 MINS)
-
-Todo Personal
-
-Todo Personal
-
 23:30 - 00:00 (30 MINS)
 
 Noticias República MX con Roberto Ruíz (Repetición)
@@ -182,27 +134,51 @@ adn Noticias con Alejandro Brofft y Claudia Echeverry
 
 adn Noticias con Alejandro Brofft y Claudia Echeverry
 
+17:00 - 18:00 (1H)
+
+adn Noticias con Otoniel Martínez
+
+adn Noticias con Otoniel Martínez
+
+18:00 - 19:00 (1H)
+
+adn Noticias con Brenda Peña
+
+adn Noticias con Brenda Peña
+
+19:00 - 20:00 (1H)
+
+Ciudad Desnuda Con Yunué Cuevas y Silvana Rebolledo
+
+Ciudad Desnuda Con Yunué Cuevas y Silvana Rebolledo
+
+20:00 - 21:00 (1H)
+
+Noticias en Red con Juan Manuel Jiménez
+
+Noticias en Red con Juan Manuel Jiménez
+
+21:00 - 22:00 (1H)
+
+Es Noticia con Lucy Bravo
+
+Es Noticia con Lucy Bravo
+
+22:00 - 22:30 (30 MINS)
+
+Noticias República MX con Roberto Ruíz
+
+Noticias República MX con Roberto Ruíz
+
+22:30 - 23:00 (30 MINS)
+
+Mesa República Mx (Repetición)
+
+Mesa República Mx (Repetición)
+
 Sin transmisión disponible
 
 EN VIVO
-15:00 - 21:30 (6H 30M)
-
-Hechos en vivo
-
-Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
-
-21:30 - 22:30 (1H)
-
-+Hechos
-
-+Hechos trae para ti la mejor información.
-
-22:30 - 23:15 (45 MINS)
-
-Hechos con Javier Alatorre
-
-Hechos con Javier Alatorre
-
 23:15 - 05:50 (6H 35M)
 
 Hechos en vivo
@@ -245,6 +221,18 @@ Hechos en vivo
 
 Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
 
+21:30 - 22:30 (1H)
+
++Hechos
+
++Hechos trae para ti la mejor información.
+
+22:30 - 23:15 (45 MINS)
+
+Hechos con Javier Alatorre
+
+Hechos con Javier Alatorre
+
 Sin transmisión disponible
 
 EN VIVO
@@ -290,12 +278,6 @@ Infieles
 Sin transmisión disponible
 
 EN VIVO
-16:00 - 22:30 (6H 30M)
-
-En su punto con Baró
-
-En su punto con Baró
-
 22:30 - 00:00 (1H 30M)
 
 La cocina de María
@@ -332,27 +314,61 @@ En su punto con Baró
 
 En su punto con Baró
 
+22:30 - 00:00 (1H 30M)
+
+La cocina de María
+
+La cocina de María
+
 Sin transmisión disponible
 
 EN VIVO
-17:30 - 18:00 (30 MINS)
+23:00 - 00:00 (1H)
 
-Hechos Meridiano Michoacán
+adn Noticias en Guerrero
 
-Hechos Meridiano Michoacán
+adn Noticias en Guerrero
 
-18:00 - 18:30 (30 MINS)
+00:00 - 01:00 (1H)
 
-Hechos Meridiano Zacatecas
+adn Noticias en Bajío
 
-Hechos Meridiano Zacatecas
+adn Noticias en Bajío
 
-18:30 - 19:00 (30 MINS)
+01:00 - 02:00 (1H)
 
-Hechos Meridiano Aguascalientes
+Info 7 Noche Michoacán
 
-Hechos Meridiano Aguascalientes
+Info 7 Noche Michoacán
 
-19:00 - 19:30 (30 MINS)
+02:00 - 02:45 (45 MINS)
 
-Hechos Meridia
+Primera Línea León
+
+Primera Línea León
+
+02:45 - 03:30 (45 MINS)
+
+Hechos AM León
+
+Hechos AM León
+
+03:30 - 04:15 (45 MINS)
+
+Hechos AM Veracruz
+
+Hechos AM Veracruz
+
+04:15 - 05:00 (45 MINS)
+
+Primera Línea Jalisco
+
+Primera Línea Jalisco
+
+05:00 - 05:45 (45 MINS)
+
+Hechos AM Jalisco
+
+Hechos AM Jalisco
+
+05:45 - 06
