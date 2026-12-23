@@ -28,9 +28,9 @@ EN VIVO
 
 SELECCIONADO
 
-adn Noticias con Alejandro Brofft y Claudia Echeverry
+Noticias República MX con Roberto Ruíz
 
-Hechos en vivo
++Hechos
 
 Azteca Noticias
 
@@ -42,7 +42,7 @@ En su punto con Baró
 
 Puro Antojo
 
-Hechos Meridiano Edomex
+adn Noticias en Morelos
 
 RegionalNews México
 
@@ -54,11 +54,11 @@ Mundo Sorprendente TV
 
 Historias de Vida
 
-Acércate a Rocío
+Lo Que la Gente Cuenta
 
 Azteca Internacional
 
-Trollhunters
+Dra Lucía
 
 Digital Test
 
@@ -66,11 +66,11 @@ Azteca Fit
 
 Nitro by TV Azteca Deportes
 
-adn Noticias con Alejandro Brofft y Claudia Echeverry
+Noticias República MX con Roberto Ruíz
 EN VIVO
 adn Noticias
-16:00 - 17:00
-1H
+22:00 - 22:30
+30 MINS
 Políticas de privacidad
 © 2026
 v1.0.1199
