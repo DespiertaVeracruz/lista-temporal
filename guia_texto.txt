@@ -29,51 +29,15 @@ en vivo
 
 AHORA
 
-16:00
+22:00
 
-16:30
+22:30
 
-17:00
+23:00
 
-17:30
+23:30
 
 EN VIVO
-16:00 - 17:00 (1H)
-
-adn Noticias con Alejandro Brofft y Claudia Echeverry
-
-adn Noticias con Alejandro Brofft y Claudia Echeverry
-
-17:00 - 18:00 (1H)
-
-adn Noticias con Otoniel Martínez
-
-adn Noticias con Otoniel Martínez
-
-18:00 - 19:00 (1H)
-
-adn Noticias con Tania Gómez
-
-adn Noticias con Tania Gómez
-
-19:00 - 20:00 (1H)
-
-Ciudad Desnuda Con Yunué Cuevas y Silvana Rebolledo
-
-Ciudad Desnuda Con Yunué Cuevas y Silvana Rebolledo
-
-20:00 - 21:00 (1H)
-
-Noticias en Red con Juan Manuel Jiménez
-
-Noticias en Red con Juan Manuel Jiménez
-
-21:00 - 22:00 (1H)
-
-Es Noticia con Lucy Bravo
-
-Es Noticia con Lucy Bravo
-
 22:00 - 22:30 (30 MINS)
 
 Noticias República MX con Roberto Ruíz
@@ -182,15 +146,45 @@ Es Tendencia Con José Luis Mora
 
 Es Tendencia Con José Luis Mora
 
+16:00 - 17:00 (1H)
+
+adn Noticias con Alejandro Brofft y Claudia Echeverry
+
+adn Noticias con Alejandro Brofft y Claudia Echeverry
+
+17:00 - 18:00 (1H)
+
+adn Noticias con Otoniel Martínez
+
+adn Noticias con Otoniel Martínez
+
+18:00 - 19:00 (1H)
+
+adn Noticias con Tania Gómez
+
+adn Noticias con Tania Gómez
+
+19:00 - 20:00 (1H)
+
+Ciudad Desnuda Con Yunué Cuevas y Silvana Rebolledo
+
+Ciudad Desnuda Con Yunué Cuevas y Silvana Rebolledo
+
+20:00 - 21:00 (1H)
+
+Noticias en Red con Juan Manuel Jiménez
+
+Noticias en Red con Juan Manuel Jiménez
+
+21:00 - 22:00 (1H)
+
+Es Noticia con Lucy Bravo
+
+Es Noticia con Lucy Bravo
+
 Sin transmisión disponible
 
 EN VIVO
-15:00 - 21:30 (6H 30M)
-
-Hechos en vivo
-
-Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
-
 21:30 - 22:30 (1H)
 
 +Hechos
@@ -244,6 +238,12 @@ Hechos Meridiano
 Hechos en vivo
 
 Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
+
+21:30 - 22:30 (1H)
+
++Hechos
+
++Hechos trae para ti la mejor información.
 
 Sin transmisión disponible
 
@@ -326,37 +326,51 @@ La cocina de María
 
 La cocina de María
 
+16:00 - 22:30 (6H 30M)
+
+En su punto con Baró
+
+En su punto con Baró
+
 Sin transmisión disponible
 
 EN VIVO
-15:45 - 16:30 (45 MINS)
+22:00 - 23:00 (1H)
+
+adn Noticias en Morelos
+
+adn Noticias en Morelos
+
+23:00 - 00:00 (1H)
+
+adn Noticias en Guerrero
+
+adn Noticias en Guerrero
+
+00:00 - 01:00 (1H)
+
+adn Noticias en Bajío
+
+adn Noticias en Bajío
+
+01:00 - 02:00 (1H)
+
+Info 7 Noche Michoacán
+
+Info 7 Noche Michoacán
+
+02:00 - 02:45 (45 MINS)
 
 Primera Línea León
 
 Primera Línea León
 
-16:30 - 17:00 (30 MINS)
+02:45 - 03:30 (45 MINS)
 
-Hechos Meridiano Edomex
+Hechos AM León
 
-Hechos Meridiano Edomex
+Hechos AM León
 
-17:00 - 17:30 (30 MINS)
+03:30 - 04:15 (45 MINS)
 
-Hechos Meridiano Bajío
-
-Hechos Meridiano Bajío
-
-17:30 - 18:00 (30 MINS)
-
-Hechos Meridiano Michoacán
-
-Hechos Meridiano Michoacán
-
-18:00 - 18:30 (30 MINS)
-
-Hechos Meridiano Zacatecas
-
-Hechos Meridiano Zacatecas
-
-18:30 - 19:00 (30 MIN
+Hechos AM Veracruz
