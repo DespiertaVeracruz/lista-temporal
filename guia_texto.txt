@@ -29,51 +29,15 @@ en vivo
 
 AHORA
 
-16:00
+22:00
 
-16:30
+22:30
 
-17:00
+23:00
 
-17:30
+23:30
 
 EN VIVO
-16:00 - 17:00 (1H)
-
-adn Noticias con Alejandro Brofft y Claudia Echeverry
-
-adn Noticias con Alejandro Brofft y Claudia Echeverry
-
-17:00 - 18:00 (1H)
-
-adn Noticias con Otoniel Martínez
-
-adn Noticias con Otoniel Martínez
-
-18:00 - 19:00 (1H)
-
-adn Noticias con Tania Gómez
-
-adn Noticias con Tania Gómez
-
-19:00 - 20:00 (1H)
-
-Ciudad Desnuda Con Yunué Cuevas y Silvana Rebolledo
-
-Ciudad Desnuda Con Yunué Cuevas y Silvana Rebolledo
-
-20:00 - 21:00 (1H)
-
-Noticias en Red con Juan Manuel Jiménez
-
-Noticias en Red con Juan Manuel Jiménez
-
-21:00 - 22:00 (1H)
-
-Es Noticia con Lucy Bravo
-
-Es Noticia con Lucy Bravo
-
 22:00 - 22:30 (30 MINS)
 
 Noticias República MX con Roberto Ruíz
@@ -188,15 +152,51 @@ adn Noticias con Tania Gómez
 
 adn Noticias con Tania Gómez
 
+16:00 - 17:00 (1H)
+
+adn Noticias con Max Espejel
+
+adn Noticias con Max Espejel
+
+17:00 - 17:30 (30 MINS)
+
+Somos Grandes
+
+Somos Grandes
+
+17:30 - 18:00 (30 MINS)
+
+adn Noticias con Max Espejel
+
+adn Noticias con Max Espejel
+
+18:00 - 19:00 (1H)
+
+Extra Noticias
+
+Extra Noticias
+
+19:00 - 20:00 (1H)
+
+Ciudad Desnuda con Tania Gómez
+
+Ciudad Desnuda con Tania Gómez
+
+20:00 - 21:00 (1H)
+
+Es Noticia con Brenda Peña
+
+Es Noticia con Brenda Peña
+
+21:00 - 22:00 (1H)
+
+adn Deportes
+
+adn Deportes
+
 Sin transmisión disponible
 
 EN VIVO
-15:00 - 21:30 (6H 30M)
-
-Hechos en vivo
-
-Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
-
 21:30 - 22:30 (1H)
 
 +Hechos
@@ -234,6 +234,12 @@ Hechos en vivo
 Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
 
 15:00 - 21:30 (6H 30M)
+
+Hechos en vivo
+
+Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
+
+21:30 - 23:15 (1H 45M)
 
 Hechos en vivo
 
@@ -320,65 +326,81 @@ La cocina de María
 
 La cocina de María
 
+16:00 - 22:30 (6H 30M)
+
+En su punto con Baró
+
+En su punto con Baró
+
 Sin transmisión disponible
 
 EN VIVO
-15:45 - 16:30 (45 MINS)
+22:00 - 23:00 (1H)
 
-Primera Línea León
+adn Noticias en Morelos
 
-Primera Línea León
+adn Noticias en Morelos
 
-16:30 - 17:00 (30 MINS)
+23:00 - 00:00 (1H)
 
-Hechos Meridiano Edomex
+adn Noticias en Guerrero
 
-Hechos Meridiano Edomex
+adn Noticias en Guerrero
 
-17:00 - 17:30 (30 MINS)
+00:00 - 00:45 (45 MINS)
 
-Hechos Meridiano Bajío
+Primera Línea Puebla
 
-Hechos Meridiano Bajío
+Primera Línea Puebla
 
-17:30 - 18:00 (30 MINS)
+00:45 - 01:45 (1H)
 
-Hechos Meridiano Michoacán
+adn Noticias en Guerrero
 
-Hechos Meridiano Michoacán
+adn Noticias en Guerrero
 
-18:00 - 18:30 (30 MINS)
+01:45 - 02:30 (45 MINS)
 
-Hechos Meridiano Zacatecas
+Hechos AM Cd. Juárez
 
-Hechos Meridiano Zacatecas
+Hechos AM Cd. Juárez
 
-18:30 - 19:00 (30 MINS)
+02:30 - 03:15 (45 MINS)
 
-Hechos Meridiano Aguascalientes
+Hechos AM Puebla
 
-Hechos Meridiano Aguascalientes
+Hechos AM Puebla
 
-19:00 - 19:30 (30 MINS)
+03:15 - 04:00 (45 MINS)
 
-Hechos Meridiano Durango
+Hechos AM Quintana Roo
 
-Hechos Meridiano Durango
+Hechos AM Quintana Roo
 
-19:30 - 20:00 (30 MINS)
+04:00 - 04:30 (30 MINS)
 
-Hechos Meridiano San Luis Potosí
+Hechos Meridiano Nayarit
 
-Hechos Meridiano San Luis Potosí
+Hechos Meridiano Nayarit
 
-20:00 - 20:30 (30 MINS)
+04:30 - 05:00 (30 MINS)
 
-Hechos Meridiano Hidalgo
+Hechos Meridiano Guerrero
 
-Hechos Meridiano Hidalgo
+Hechos Meridiano Guerrero
 
-20:30 - 21:00 (30 MINS)
+05:00 - 05:45 (45 MINS)
 
-Hechos Meridiano Jalisco
+Hechos AM Jalisco
 
-Hechos Mer
+Hechos AM Jalisco
+
+05:45 - 06:30 (45 MINS)
+
+Hechos Primera Línea Puebla
+
+Hechos Primera Línea Puebla
+
+06:30 - 07:00 (30 MINS)
+
+Hechos Meridian
