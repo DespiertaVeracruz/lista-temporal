@@ -29,63 +29,15 @@ en vivo
 
 AHORA
 
-15:30
+22:00
 
-16:00
+22:30
 
-16:30
+23:00
 
-17:00
+23:30
 
 EN VIVO
-15:00 - 16:00 (1H)
-
-El Foco
-
-El Foco
-
-16:00 - 16:30 (30 MINS)
-
-adn de la Historia
-
-adn de la Historia
-
-16:30 - 17:00 (30 MINS)
-
-La Otra Aventura
-
-La Otra Aventura
-
-17:00 - 18:00 (1H)
-
-adn Noticias con Tania Gómez
-
-adn Noticias con Tania Gómez
-
-18:00 - 19:00 (1H)
-
-adn Noticias con Max Espejel
-
-adn Noticias con Max Espejel
-
-19:00 - 20:00 (1H)
-
-Ciudad Desnuda con Tania Gómez
-
-Ciudad Desnuda con Tania Gómez
-
-20:00 - 21:00 (1H)
-
-Es Noticia con Brenda Peña
-
-Es Noticia con Brenda Peña
-
-21:00 - 22:00 (1H)
-
-Sala de Guerra
-
-Sala de Guerra
-
 22:00 - 22:30 (30 MINS)
 
 Marcaje Personal
@@ -182,15 +134,51 @@ Tren del Meme con Valentina Rodríguez y Hernán Hochtrasser
 
 Tren del Meme con Valentina Rodríguez y Hernán Hochtrasser
 
+15:00 - 16:00 (1H)
+
+Es Tendencia Con José Luis Mora
+
+Es Tendencia Con José Luis Mora
+
+16:00 - 17:00 (1H)
+
+adn Noticias con Alejandro Brofft y Claudia Echeverry
+
+adn Noticias con Alejandro Brofft y Claudia Echeverry
+
+17:00 - 18:00 (1H)
+
+adn Noticias con Otoniel Martínez
+
+adn Noticias con Otoniel Martínez
+
+18:00 - 19:00 (1H)
+
+adn Noticias con Brenda Peña
+
+adn Noticias con Brenda Peña
+
+19:00 - 20:00 (1H)
+
+Ciudad Desnuda Con Yunué Cuevas y Silvana Rebolledo
+
+Ciudad Desnuda Con Yunué Cuevas y Silvana Rebolledo
+
+20:00 - 21:00 (1H)
+
+Noticias en Red con Juan Manuel Jiménez
+
+Noticias en Red con Juan Manuel Jiménez
+
+21:00 - 22:00 (1H)
+
+Es Noticia con Lucy Bravo
+
+Es Noticia con Lucy Bravo
+
 Sin transmisión disponible
 
 EN VIVO
-15:00 - 21:30 (6H 30M)
-
-Hechos en vivo
-
-Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
-
 21:30 - 23:15 (1H 45M)
 
 Hechos en vivo
@@ -233,6 +221,18 @@ Hechos Meridiano
 
 Hechos Meridiano
 
+15:00 - 21:30 (6H 30M)
+
+Hechos en vivo
+
+Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
+
+21:30 - 22:30 (1H)
+
++Hechos
+
++Hechos trae para ti la mejor información.
+
 Sin transmisión disponible
 
 EN VIVO
@@ -278,48 +278,51 @@ Infieles
 Sin transmisión disponible
 
 EN VIVO
-15:00 - 16:00 (1H)
+16:00 - 22:30 (6H 30M)
 
-adn Noticias en Baja California
+En su punto con Baró
 
-adn Noticias en Baja California
+En su punto con Baró
 
-16:00 - 17:00 (1H)
+22:30 - 00:00 (1H 30M)
 
-adn Noticias en Sinaloa
+La cocina de María
 
-adn Noticias en Sinaloa
+La cocina de María
 
-17:00 - 18:00 (1H)
+00:00 - 06:30 (6H 30M)
 
-adn Noticias en Querétaro
+En su punto con Baró
 
-adn Noticias en Querétaro
+En su punto con Baró
 
-18:00 - 19:00 (1H)
+06:30 - 08:00 (1H 30M)
 
-adn Noticias Península
+La cocina de María
 
-adn Noticias Península
+La cocina de María
 
-19:00 - 20:00 (1H)
+08:00 - 14:30 (6H 30M)
 
-Info 7 Hidalgo
+En su punto con Baró
 
-Info 7 Hidalgo
+En su punto con Baró
 
-20:00 - 20:45 (45 MINS)
+14:30 - 16:00 (1H 30M)
 
-Hechos AM Jalisco
+La cocina de María
 
-Hechos AM Jalisco
+La cocina de María
 
-20:45 - 21:45 (1H)
+16:00 - 22:30 (6H 30M)
 
-Info 7 Noche Jalisco
+En su punto con Baró
 
-Info 7 Noche Jalisco
+En su punto con Baró
 
+Sin transmisión disponible
+
+EN VIVO
 21:45 - 22:45 (1H)
 
 Info 7 Michoacán
@@ -356,26 +359,4 @@ Primera Línea León
 
 Primera Línea León
 
-02:45 - 03:30 (45 MINS)
-
-Hechos AM León
-
-Hechos AM León
-
-03:30 - 04:15 (45 MINS)
-
-Hechos AM Veracruz
-
-Hechos AM Veracruz
-
-04:15 - 05:00 (45 MINS)
-
-Primera Línea Jalisco
-
-Primera Línea Jalisco
-
-05:00 - 05:30 (30 MINS)
-
-Hechos Meridiano Estado de México
-
-Hec
+02:45 - 
