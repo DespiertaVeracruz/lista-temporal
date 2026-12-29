@@ -28,93 +28,15 @@ En vivo
 
 AHORA
 
-19:00
+08:00
 
-19:30
+08:30
 
-20:00
+09:00
 
-20:30
+09:30
 
 EN VIVO
-
-19:00 - 20:00 (1H)
-
-Ciudad Desnuda Con Yunué Cuevas y Silvana Rebolledo
-
-Ciudad Desnuda Con Yunué Cuevas y Silvana Rebolledo
-
-20:00 - 21:00 (1H)
-
-Noticias en Red con Juan Manuel Jiménez
-
-Noticias en Red con Juan Manuel Jiménez
-
-21:00 - 22:00 (1H)
-
-Es Noticia con Lucy Bravo
-
-Es Noticia con Lucy Bravo
-
-22:00 - 22:30 (30 MINS)
-
-Noticias República MX con Roberto Ruíz
-
-Noticias República MX con Roberto Ruíz
-
-22:30 - 23:00 (30 MINS)
-
-Mesa República Mx (Repetición)
-
-Mesa República Mx (Repetición)
-
-23:00 - 23:30 (30 MINS)
-
-Todo Personal
-
-Todo Personal
-
-23:30 - 00:00 (30 MINS)
-
-Noticias República MX con Roberto Ruíz (Repetición)
-
-Noticias República MX con Roberto Ruíz (Repetición)
-
-00:00 - 00:30 (30 MINS)
-
-Primer Círculo
-
-Primer Círculo
-
-00:30 - 01:00 (30 MINS)
-
-Programa disponible solo por TV
-
-Programa disponible solo por TV
-
-01:00 - 05:00 (4H)
-
-Programa disponible solo por TV
-
-Programa disponible solo por TV
-
-05:00 - 06:00 (1H)
-
-Noticias Para Despertar con Nina Andrade
-
-Noticias Para Despertar con Nina Andrade
-
-06:00 - 07:00 (1H)
-
-Noticias En Tiempo Real Con Sarahí Uribe y Viridiana Hernández
-
-Noticias En Tiempo Real Con Sarahí Uribe y Viridiana Hernández
-
-07:00 - 08:00 (1H)
-
-Así Amanece con Leonardo Curzio
-
-Así Amanece con Leonardo Curzio
 
 08:00 - 09:00 (1H)
 
@@ -182,9 +104,111 @@ adn Noticias con Brenda Peña
 
 adn Noticias con Brenda Peña
 
+19:00 - 20:00 (1H)
+
+Ciudad Desnuda Con Yunué Cuevas y Silvana Rebolledo
+
+Ciudad Desnuda Con Yunué Cuevas y Silvana Rebolledo
+
+20:00 - 21:00 (1H)
+
+Noticias en Red con Juan Manuel Jiménez
+
+Noticias en Red con Juan Manuel Jiménez
+
+21:00 - 22:00 (1H)
+
+Es Noticia con Lucy Bravo
+
+Es Noticia con Lucy Bravo
+
+22:00 - 22:30 (30 MINS)
+
+Noticias República MX con Roberto Ruíz
+
+Noticias República MX con Roberto Ruíz
+
+22:30 - 23:00 (30 MINS)
+
+Mesa República Mx (Repetición)
+
+Mesa República Mx (Repetición)
+
+23:00 - 23:30 (30 MINS)
+
+Todo Personal
+
+Todo Personal
+
+23:30 - 00:00 (30 MINS)
+
+Gabinete de sombra
+
+Gabinete de sombra
+
+00:00 - 00:15 (15 MINS)
+
+La Entrevista con Sarmiento
+
+La Entrevista con Sarmiento
+
+00:15 - 00:30 (15 MINS)
+
+Nombres, Nombres y Nombres
+
+Nombres, Nombres y Nombres
+
+00:30 - 01:00 (30 MINS)
+
+México Bravo
+
+México Bravo
+
+01:00 - 05:00 (4H)
+
+Programa disponible solo por TV
+
+Programa disponible solo por TV
+
+05:00 - 06:00 (1H)
+
+Noticias Para Despertar con Nina Andrade
+
+Noticias Para Despertar con Nina Andrade
+
+06:00 - 07:00 (1H)
+
+Noticias En Tiempo Real Con Sarahí Uribe y Viridiana Hernández
+
+Noticias En Tiempo Real Con Sarahí Uribe y Viridiana Hernández
+
+07:00 - 08:00 (1H)
+
+Así Amanece con Leonardo Curzio
+
+Así Amanece con Leonardo Curzio
+
 Sin transmisión disponible
 
 EN VIVO
+
+08:00 - 08:55 (55 MINS)
+
+Hechos AM
+
+Hechos AM
+
+08:55 - 14:00 (5H 5M)
+
+Hechos en vivo
+
+Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
+
+14:00 - 15:00 (1H)
+
+Hechos Meridiano
+
+Hechos Meridiano
 
 15:00 - 21:30 (6H 30M)
 
@@ -222,39 +246,9 @@ Hechos AM
 
 Hechos AM
 
-08:00 - 08:55 (55 MINS)
-
-Hechos AM
-
-Hechos AM
-
-08:55 - 14:00 (5H 5M)
-
-Hechos en vivo
-
-Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
-
-14:00 - 15:00 (1H)
-
-Hechos Meridiano
-
-Hechos Meridiano
-
-15:00 - 21:30 (6H 30M)
-
-Hechos en vivo
-
-Azteca Noticias es el canal de noticias en vivo que informa la actualidad de México y el mundo, con noticias, análisis y reportajes todo el día.
-
 Sin transmisión disponible
 
 EN VIVO
-
-12:00 - 00:00 (12H)
-
-Dramas de Familia
-
-Dramas de Familia
 
 00:00 - 12:00 (12H)
 
@@ -268,13 +262,15 @@ Dramas de Familia
 
 Dramas de Familia
 
+00:00 - 12:00 (12H)
+
+Dramas de Familia
+
+Dramas de Familia
+
 Sin transmisión disponible
 
 EN VIVO
-
-12:00 - 00:00 (12H)
-
-Infieles
 
 00:00 - 12:00 (12H)
 
@@ -286,9 +282,27 @@ Infieles
 
 Infieles
 
+00:00 - 12:00 (12H)
+
+Infieles
+
+Infieles
+
 Sin transmisión disponible
 
 EN VIVO
+
+08:00 - 14:30 (6H 30M)
+
+En su punto con Baró
+
+En su punto con Baró
+
+14:30 - 16:00 (1H 30M)
+
+La cocina de María
+
+La cocina de María
 
 16:00 - 22:30 (6H 30M)
 
@@ -314,48 +328,56 @@ La cocina de María
 
 La cocina de María
 
-08:00 - 14:30 (6H 30M)
-
-En su punto con Baró
-
-En su punto con Baró
-
-14:30 - 16:00 (1H 30M)
-
-La cocina de María
-
-La cocina de María
-
-16:00 - 22:30 (6H 30M)
-
-En su punto con Baró
-
-En su punto con Baró
-
 Sin transmisión disponible
 
 EN VIVO
 
-19:00 - 19:30 (30 MINS)
+08:00 - 09:00 (1H)
 
-Hechos Meridiano Durango
+adn Noticias Península
 
-Hechos Meridiano Durango
+adn Noticias Península
 
-19:30 - 20:00 (30 MINS)
+09:00 - 09:45 (45 MINS)
 
-Hechos Meridiano San Luis Potosí
+Primera Línea León
 
-Hechos Meridiano San Luis Potosí
+Primera Línea León
 
-20:00 - 20:30 (30 MINS)
+09:45 - 10:30 (45 MINS)
 
-Hechos Meridiano Hidalgo
+Hechos AM León
 
-Hechos Meridiano Hidalgo
+Hechos AM León
 
-20:30 - 21:00 (30 MINS)
+10:30 - 11:15 (45 MINS)
 
-Hechos Meridiano Jalisco
+Hechos AM Veracruz
 
-He
+Hechos AM Veracruz
+
+11:15 - 12:00 (45 MINS)
+
+Primera Línea Jalisco
+
+Primera Línea Jalisco
+
+12:00 - 12:45 (45 MINS)
+
+Hechos AM Jalisco
+
+Hechos AM Jalisco
+
+12:45 - 13:30 (45 MINS)
+
+Hechos Primera Línea Puebla
+
+Hechos Primera Línea Puebla
+
+13:30 - 14:15 (45 MINS)
+
+Hechos AM Puebla
+
+Hechos AM Puebla
+
+14:15 - 
