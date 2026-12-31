@@ -1,13 +1,11 @@
-Canales encontrados en la guia: 11
+Canales encontrados en la guia: 9
 adn Noticias (683a80b644ba64f6068a51af): OK
 Azteca Noticias (685c57312e388c0e9cacb4d8): OK
 Dramas de Familia (6a5edbfa3abc9ba70e1a2546): OK
-Infieles (6a345f859955089577c5a61c): OK
-Puro Antojo (6759e2bae182783ceb3cebff): OK
+Infieles (6a345f859955089577c5a61c): FALLO
 RegionalNews México (686c4c6eb03d6c0e7b5e25a0): OK
-Migajeros (6a5ed71e20e7b629c0e762d6): OK
-Mundo Sorprendente TV (6719b8b862e13bd63c85325f): OK
-Historias de Vida (6a5edb21023aba100ce35791): OK
+Migajeros (6a5ed71e20e7b629c0e762d6): FALLO
+Historias de Vida (6a5edb21023aba100ce35791): FALLO
 Azteca Internacional (65a1d2fd7e7f14355550d570): OK
 Nitro by TV Azteca Deportes (6994be4d5caab0723aaab37c): OK
 Azteca 7 (67da2962c4eed1a805b30e61, directo): FALLO
