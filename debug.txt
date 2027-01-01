@@ -6,7 +6,7 @@ Infieles (6a345f859955089577c5a61c): FALLO
 Puro Antojo (6759e2bae182783ceb3cebff): OK
 RegionalNews México (686c4c6eb03d6c0e7b5e25a0): OK
 Migajeros (6a5ed71e20e7b629c0e762d6): FALLO
-Mundo Sorprendente TV (6719b8b862e13bd63c85325f): OK
+Mundo Sorprendente TV (6719b8b862e13bd63c85325f): FALLO
 Historias de Vida (6a5edb21023aba100ce35791): FALLO
 Azteca Internacional (65a1d2fd7e7f14355550d570): OK
 Nitro by TV Azteca Deportes (6994be4d5caab0723aaab37c): OK
